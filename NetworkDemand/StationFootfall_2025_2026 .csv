@@ -295454,15 +295454,15 @@ TravelDate,DayOfWeek,Station,EntryTapCount,ExitTapCount
 20261121,Saturday,Aldgate East,15535,14452
 20261121,Saturday,All Saints,1349,1210
 20261121,Saturday,Alperton,44,54
-20261121,Saturday,Amersham,2522,2376
+20261121,Saturday,Amersham,2522,2378
 20261121,Saturday,Anerley,1254,991
 20261121,Saturday,Angel,18437,20887
 20261121,Saturday,Archway,10310,9329
 20261121,Saturday,Arnos Grove,133,637
 20261121,Saturday,Arsenal,101,340
-20261121,Saturday,Baker Street,32283,32117
+20261121,Saturday,Baker Street,32284,32117
 20261121,Saturday,Balham,15495,14862
-20261121,Saturday,Bank,21182,23680
+20261121,Saturday,Bank,21182,23681
 20261121,Saturday,Barbican,5835,5653
 20261121,Saturday,Barking,19448,19114
 20261121,Saturday,Barking Riverside,1243,1096
@@ -295474,21 +295474,21 @@ TravelDate,DayOfWeek,Station,EntryTapCount,ExitTapCount
 20261121,Saturday,Beckton Park,480,393
 20261121,Saturday,Becontree,3736,3459
 20261121,Saturday,Belsize Park,6250,5886
-20261121,Saturday,Bermondsey,11499,11693
-20261121,Saturday,Bethnal Green,15961,15231
+20261121,Saturday,Bermondsey,11501,11694
+20261121,Saturday,Bethnal Green,15962,15231
 20261121,Saturday,Bethnal Green NR,2414,2435
 20261121,Saturday,Blackfriars,11509,10064
 20261121,Saturday,Blackhorse Road,13722,12185
 20261121,Saturday,Blackwall,1369,1169
-20261121,Saturday,Bond Street,101467,94354
+20261121,Saturday,Bond Street,101607,94368
 20261121,Saturday,Borough,5228,5484
 20261121,Saturday,Boston Manor,16,109
-20261121,Saturday,Bounds Green,136,935
+20261121,Saturday,Bounds Green,136,937
 20261121,Saturday,Bow Church,2358,2147
 20261121,Saturday,Bow Road,5507,5477
 20261121,Saturday,Brent Cross,2441,2331
 20261121,Saturday,Brentwood,4121,3806
-20261121,Saturday,Brixton,32694,32460
+20261121,Saturday,Brixton,32701,32517
 20261121,Saturday,Brockley,5571,4960
 20261121,Saturday,Bromley-by-Bow,4777,4580
 20261121,Saturday,Brondesbury,3874,3434
@@ -295499,41 +295499,41 @@ TravelDate,DayOfWeek,Station,EntryTapCount,ExitTapCount
 20261121,Saturday,Burnt Oak,3499,3253
 20261121,Saturday,Bush Hill Park,2187,1633
 20261121,Saturday,Bushey,1496,738
-20261121,Saturday,Caledonian Road,283,725
+20261121,Saturday,Caledonian Road,283,727
 20261121,Saturday,Caledonian Road & Barnsbury,2707,2513
 20261121,Saturday,Cambridge Heath,1386,1543
 20261121,Saturday,Camden Road,6635,6862
-20261121,Saturday,Camden Town,32052,35556
-20261121,Saturday,Canada Water,16167,15856
-20261121,Saturday,Canary Wharf,43868,42613
+20261121,Saturday,Camden Town,32054,35557
+20261121,Saturday,Canada Water,16168,15857
+20261121,Saturday,Canary Wharf,43986,42614
 20261121,Saturday,Canary Wharf DLR,8140,8586
 20261121,Saturday,Canary Wharf Elizabeth Line,22619,25860
-20261121,Saturday,Canning Town,20097,20374
+20261121,Saturday,Canning Town,20099,20374
 20261121,Saturday,Cannon Street,3990,3183
 20261121,Saturday,Canonbury,4743,4528
 20261121,Saturday,Canons Park,3283,3283
 20261121,Saturday,Carpenders Park,0,4
 20261121,Saturday,Chadwell Heath,6428,5783
 20261121,Saturday,Chalfont & Latimer,1393,1406
-20261121,Saturday,Chalk Farm,8072,6634
+20261121,Saturday,Chalk Farm,8074,6634
 20261121,Saturday,Chancery Lane,5521,5368
-20261121,Saturday,Charing Cross,39366,29805
+20261121,Saturday,Charing Cross,39367,29808
 20261121,Saturday,Chesham,1312,1267
 20261121,Saturday,Cheshunt,3808,3382
 20261121,Saturday,Chigwell,283,259
 20261121,Saturday,Chingford,3251,3100
 20261121,Saturday,Chiswick Park,26,240
 20261121,Saturday,Chorleywood,963,903
-20261121,Saturday,Clapham Common,13543,14440
+20261121,Saturday,Clapham Common,13546,14440
 20261121,Saturday,Clapham High Street,2495,2618
 20261121,Saturday,Clapham Junction,31894,31855
 20261121,Saturday,Clapham North,8315,8348
-20261121,Saturday,Clapham South,8739,8476
+20261121,Saturday,Clapham South,8740,8480
 20261121,Saturday,Clapton,2951,2670
-20261121,Saturday,Cockfosters,101,192
+20261121,Saturday,Cockfosters,101,195
 20261121,Saturday,Colindale,8594,8289
-20261121,Saturday,Colliers Wood,7974,7451
-20261121,Saturday,Covent Garden,3244,505
+20261121,Saturday,Colliers Wood,7974,7453
+20261121,Saturday,Covent Garden,3245,505
 20261121,Saturday,Crossharbour,2718,2374
 20261121,Saturday,Crouch Hill,1304,1487
 20261121,Saturday,Croxley,968,978
@@ -295553,7 +295553,7 @@ TravelDate,DayOfWeek,Station,EntryTapCount,ExitTapCount
 20261121,Saturday,Dollis Hill,4673,4190
 20261121,Saturday,Ealing Broadway,26926,28419
 20261121,Saturday,Ealing Common,16,106
-20261121,Saturday,Earls Court,22101,23880
+20261121,Saturday,Earls Court,22101,23882
 20261121,Saturday,East Acton,4162,3957
 20261121,Saturday,East Finchley,7965,7676
 20261121,Saturday,East Ham,14320,13502
@@ -295562,31 +295562,31 @@ TravelDate,DayOfWeek,Station,EntryTapCount,ExitTapCount
 20261121,Saturday,Eastcote,2154,2176
 20261121,Saturday,Edgware,5713,6002
 20261121,Saturday,Edgware Road B,4845,5031
-20261121,Saturday,Edgware Road C&H,9285,9250
+20261121,Saturday,Edgware Road C&H,9285,9251
 20261121,Saturday,Edmonton Green,4903,4229
-20261121,Saturday,Elephant & Castle,19697,19797
+20261121,Saturday,Elephant & Castle,19750,19797
 20261121,Saturday,Elm Park,3376,3256
 20261121,Saturday,Elverson Road,1378,1074
-20261121,Saturday,Embankment,38597,35350
+20261121,Saturday,Embankment,38598,35350
 20261121,Saturday,Emerson Park,381,211
 20261121,Saturday,Enfield Town,4464,3847
 20261121,Saturday,Epping,4922,4642
-20261121,Saturday,Euston,56462,57735
+20261121,Saturday,Euston,56469,57740
 20261121,Saturday,Euston NR,7042,10954
-20261121,Saturday,Euston Square,14687,13683
+20261121,Saturday,Euston Square,14689,13683
 20261121,Saturday,Fairlop,1347,1344
 20261121,Saturday,Farringdon,43219,42002
 20261121,Saturday,Finchley Central,6454,6335
 20261121,Saturday,Finchley Road,10121,9552
 20261121,Saturday,Finchley Road & Frognal,2822,2640
-20261121,Saturday,Finsbury Park,40216,34899
+20261121,Saturday,Finsbury Park,40216,34905
 20261121,Saturday,Forest Gate,8839,8128
 20261121,Saturday,Forest Hill,5840,5147
-20261121,Saturday,Fulham Broadway,20697,20647
+20261121,Saturday,Fulham Broadway,20698,20647
 20261121,Saturday,Gallions Reach,1935,1596
 20261121,Saturday,Gants Hill,6033,5760
 20261121,Saturday,Gidea Park,4696,4383
-20261121,Saturday,Gloucester Road,14803,13301
+20261121,Saturday,Gloucester Road,14803,13302
 20261121,Saturday,Golders Green,7592,7592
 20261121,Saturday,Goldhawk Road,3190,3144
 20261121,Saturday,Goodge Street,7314,5507
@@ -295594,7 +295594,7 @@ TravelDate,DayOfWeek,Station,EntryTapCount,ExitTapCount
 20261121,Saturday,Gospel Oak,3803,3655
 20261121,Saturday,Grange Hill,408,338
 20261121,Saturday,Great Portland Street,7164,6103
-20261121,Saturday,Green Park,54052,61391
+20261121,Saturday,Green Park,54055,61393
 20261121,Saturday,Greenford,4554,4233
 20261121,Saturday,Greenwich,6293,6381
 20261121,Saturday,Gunnersbury,5286,4540
@@ -295604,7 +295604,7 @@ TravelDate,DayOfWeek,Station,EntryTapCount,ExitTapCount
 20261121,Saturday,Haggerston,5006,5152
 20261121,Saturday,Hainault,3451,3344
 20261121,Saturday,Hammersmith C&H,17443,17903
-20261121,Saturday,Hammersmith D&P,14317,11262
+20261121,Saturday,Hammersmith D&P,14317,11265
 20261121,Saturday,Hampstead,6364,7038
 20261121,Saturday,Hampstead Heath,4993,5172
 20261121,Saturday,Hanger Lane,5380,4677
@@ -295620,17 +295620,17 @@ TravelDate,DayOfWeek,Station,EntryTapCount,ExitTapCount
 20261121,Saturday,Heathrow T4 TfL Rail/HEx,4584,3934
 20261121,Saturday,Heathrow T5 TfL Rail/HEx,8923,7583
 20261121,Saturday,Heathrow Terminal 4,43,28
-20261121,Saturday,Heathrow Terminal 5,282,187
+20261121,Saturday,Heathrow Terminal 5,283,190
 20261121,Saturday,Heathrow Terminals 2&3,554,246
 20261121,Saturday,Hendon Central,6217,5644
 20261121,Saturday,Heron Quays,4800,4987
 20261121,Saturday,High Barnet,5826,5775
 20261121,Saturday,High Street Kensington,15164,14726
 20261121,Saturday,Highams Park,3744,3347
-20261121,Saturday,Highbury & Islington,28714,29013
+20261121,Saturday,Highbury & Islington,28717,29013
 20261121,Saturday,Highgate,6927,7055
 20261121,Saturday,Hillingdon,1359,1271
-20261121,Saturday,Holborn,25983,26626
+20261121,Saturday,Holborn,25985,26627
 20261121,Saturday,Holland Park,4597,4468
 20261121,Saturday,Holloway Road,335,723
 20261121,Saturday,Homerton,6343,5468
@@ -295642,22 +295642,22 @@ TravelDate,DayOfWeek,Station,EntryTapCount,ExitTapCount
 20261121,Saturday,Hoxton,5757,6458
 20261121,Saturday,Hyde Park Corner,1357,208
 20261121,Saturday,Ickenham,809,865
-20261121,Saturday,Ilford,15396,15370
+20261121,Saturday,Ilford,15396,15459
 20261121,Saturday,Imperial Wharf,3988,3948
 20261121,Saturday,Island Gardens,2506,1832
 20261121,Saturday,Iver,337,253
-20261121,Saturday,Kennington,7669,9527
+20261121,Saturday,Kennington,7707,9530
 20261121,Saturday,Kensal Green,1,28
 20261121,Saturday,Kensal Rise,4310,3954
 20261121,Saturday,Kensington Olympia,3941,4373
-20261121,Saturday,Kentish Town,10111,9587
+20261121,Saturday,Kentish Town,10115,9588
 20261121,Saturday,Kentish Town West,2813,2813
 20261121,Saturday,Kenton,1,6
-20261121,Saturday,Kew Gardens,47,50
-20261121,Saturday,Kilburn,7866,8125
+20261121,Saturday,Kew Gardens,3957,3606
+20261121,Saturday,Kilburn,7866,8126
 20261121,Saturday,Kilburn Park,4104,3717
 20261121,Saturday,King George V,1397,1196
-20261121,Saturday,Kings Cross St Pancras,129147,123011
+20261121,Saturday,Kings Cross St Pancras,129152,123057
 20261121,Saturday,Kingsbury,4330,4422
 20261121,Saturday,Knightsbridge,2140,461
 20261121,Saturday,Ladbroke Grove,12850,11338
@@ -295666,43 +295666,43 @@ TravelDate,DayOfWeek,Station,EntryTapCount,ExitTapCount
 20261121,Saturday,Langdon Park,2775,2342
 20261121,Saturday,Langley Berks,886,778
 20261121,Saturday,Latimer Road,2084,2022
-20261121,Saturday,Leicester Square,52003,53279
+20261121,Saturday,Leicester Square,52022,53412
 20261121,Saturday,Lewisham DLR,6319,4889
 20261121,Saturday,Leyton,15656,14907
 20261121,Saturday,Leyton Midland Road,2128,1956
-20261121,Saturday,Leytonstone,9956,10166
+20261121,Saturday,Leytonstone,9956,10167
 20261121,Saturday,Leytonstone High Road,1531,1473
 20261121,Saturday,Limehouse DLR,6067,5488
 20261121,Saturday,Liverpool St NR,41838,41878
-20261121,Saturday,Liverpool Street,94038,95199
-20261121,Saturday,London Bridge,98721,92748
+20261121,Saturday,Liverpool Street,94040,95203
+20261121,Saturday,London Bridge,98727,92763
 20261121,Saturday,London City Airport,1273,1035
 20261121,Saturday,London Fields,2512,2748
 20261121,Saturday,Loughton,4251,4479
 20261121,Saturday,Maida Vale,3889,3464
 20261121,Saturday,Maidenhead,2197,2143
-20261121,Saturday,Manor House,370,1325
+20261121,Saturday,Manor House,371,1325
 20261121,Saturday,Manor Park,6063,5150
 20261121,Saturday,Mansion House,3054,3396
 20261121,Saturday,Marble Arch,28148,27419
 20261121,Saturday,Maryland,6301,5421
 20261121,Saturday,Marylebone,13418,14194
-20261121,Saturday,Mile End,15242,15275
+20261121,Saturday,Mile End,15244,15276
 20261121,Saturday,Mill Hill East,1764,1736
-20261121,Saturday,Monument,12484,10258
+20261121,Saturday,Monument,12484,10511
 20261121,Saturday,Moor Park,756,855
 20261121,Saturday,Moorgate,18471,22180
-20261121,Saturday,Morden,12505,12372
-20261121,Saturday,Mornington Crescent,5380,3508
+20261121,Saturday,Morden,12507,12373
+20261121,Saturday,Mornington Crescent,5381,3508
 20261121,Saturday,Mudchute,1877,1557
 20261121,Saturday,Neasden,3354,3061
 20261121,Saturday,New Cross,3928,3859
 20261121,Saturday,New Cross Gate,6621,7114
 20261121,Saturday,Newbury Park,4458,4349
 20261121,Saturday,Nine Elms,5580,5297
-20261121,Saturday,North Acton,7900,8254
+20261121,Saturday,North Acton,7900,8260
 20261121,Saturday,North Ealing,8,16
-20261121,Saturday,North Greenwich,46965,51180
+20261121,Saturday,North Greenwich,46965,51191
 20261121,Saturday,North Harrow,2278,1999
 20261121,Saturday,Northfields,80,277
 20261121,Saturday,Northolt,6040,5498
@@ -295710,21 +295710,21 @@ TravelDate,DayOfWeek,Station,EntryTapCount,ExitTapCount
 20261121,Saturday,Northwood,2885,2679
 20261121,Saturday,Northwood Hills,1949,1809
 20261121,Saturday,Norwood Junction,5684,4805
-20261121,Saturday,Notting Hill Gate,26964,32472
+20261121,Saturday,Notting Hill Gate,26966,32475
 20261121,Saturday,Oakwood,96,373
 20261121,Saturday,Old Street,19542,20632
 20261121,Saturday,Osterley,15,151
 20261121,Saturday,Oval,6853,6698
-20261121,Saturday,Oxford Circus,71722,120845
-20261121,Saturday,Paddington,56428,53414
+20261121,Saturday,Oxford Circus,71729,120849
+20261121,Saturday,Paddington,56428,53417
 20261121,Saturday,Paddington EL,38079,40542
 20261121,Saturday,Park Royal,26,20
 20261121,Saturday,Parsons Green,7126,6756
 20261121,Saturday,Peckham Rye,9077,9951
 20261121,Saturday,Penge West,1029,843
 20261121,Saturday,Perivale,2454,2411
-20261121,Saturday,Piccadilly Circus,41975,33857
-20261121,Saturday,Pimlico,9081,9118
+20261121,Saturday,Piccadilly Circus,41975,33942
+20261121,Saturday,Pimlico,9081,9166
 20261121,Saturday,Pinner,3283,3048
 20261121,Saturday,Plaistow,5988,5497
 20261121,Saturday,Pontoon Dock DLR,2863,2593
@@ -295735,7 +295735,7 @@ TravelDate,DayOfWeek,Station,EntryTapCount,ExitTapCount
 20261121,Saturday,Putney Bridge,5521,5757
 20261121,Saturday,Queens Park,6800,7784
 20261121,Saturday,Queens Rd Peckham,4606,4481
-20261121,Saturday,Queensbury,3938,3852
+20261121,Saturday,Queensbury,4286,3884
 20261121,Saturday,Queensway,9707,10923
 20261121,Saturday,Ravenscourt Park,1917,1722
 20261121,Saturday,Rayners Lane,2740,2915
@@ -295754,13 +295754,13 @@ TravelDate,DayOfWeek,Station,EntryTapCount,ExitTapCount
 20261121,Saturday,Ruislip,1585,1570
 20261121,Saturday,Ruislip Gardens,1434,1218
 20261121,Saturday,Ruislip Manor,1538,1466
-20261121,Saturday,Russell Square,562,553
+20261121,Saturday,Russell Square,563,553
 20261121,Saturday,Seven Kings,5315,4603
-20261121,Saturday,Seven Sisters,27446,29778
-20261121,Saturday,Shadwell DLR,6137,6299
+20261121,Saturday,Seven Sisters,27446,29779
+20261121,Saturday,Shadwell DLR,6139,6300
 20261121,Saturday,Shadwell LO,7538,7674
 20261121,Saturday,Shenfield,4287,4014
-20261121,Saturday,Shepherds Bush,26834,26480
+20261121,Saturday,Shepherds Bush,26836,26481
 20261121,Saturday,Shepherds Bush LO,11357,12063
 20261121,Saturday,Shepherds Bush Market,5169,4997
 20261121,Saturday,Shoreditch High Street,10266,11917
@@ -295770,7 +295770,7 @@ TravelDate,DayOfWeek,Station,EntryTapCount,ExitTapCount
 20261121,Saturday,Snaresbrook,2491,2309
 20261121,Saturday,South Acton,1533,1172
 20261121,Saturday,South Ealing,41,186
-20261121,Saturday,South Harrow,21,440
+20261121,Saturday,South Harrow,21,441
 20261121,Saturday,South Kensington,33599,37774
 20261121,Saturday,South Quay,3243,2819
 20261121,Saturday,South Ruislip,2449,2379
@@ -295780,21 +295780,21 @@ TravelDate,DayOfWeek,Station,EntryTapCount,ExitTapCount
 20261121,Saturday,Southall,10541,9575
 20261121,Saturday,Southbury,1405,1672
 20261121,Saturday,Southfields,6086,5509
-20261121,Saturday,Southgate,171,671
+20261121,Saturday,Southgate,171,672
 20261121,Saturday,Southwark,9510,10075
 20261121,Saturday,St James Street,2404,2378
 20261121,Saturday,St James's Park,8964,9948
-20261121,Saturday,St Johns Wood,7310,7615
+20261121,Saturday,St Johns Wood,7311,7615
 20261121,Saturday,St Pauls,9369,8688
 20261121,Saturday,Stamford Brook,1598,1497
 20261121,Saturday,Stamford Hill,858,718
-20261121,Saturday,Stanmore,5576,5425
+20261121,Saturday,Stanmore,5576,5427
 20261121,Saturday,Star Lane DLR,1,0
-20261121,Saturday,Stepney Green,5502,5323
-20261121,Saturday,Stockwell,11980,11051
+20261121,Saturday,Stepney Green,5502,5324
+20261121,Saturday,Stockwell,11980,11052
 20261121,Saturday,Stoke Newington,2454,2084
-20261121,Saturday,Stonebridge Park,20,0
-20261121,Saturday,Stratford,108064,114692
+20261121,Saturday,Stonebridge Park,25,0
+20261121,Saturday,Stratford,108093,114693
 20261121,Saturday,Stratford International,35,4
 20261121,Saturday,Sudbury Hill,24,38
 20261121,Saturday,Sudbury Town,6,26
@@ -295805,10 +295805,10 @@ TravelDate,DayOfWeek,Station,EntryTapCount,ExitTapCount
 20261121,Saturday,Temple,8484,7825
 20261121,Saturday,Theobalds Grove,1349,1165
 20261121,Saturday,Theydon Bois,1393,1262
-20261121,Saturday,Tooting Bec,9279,8742
-20261121,Saturday,Tooting Broadway,17222,16546
-20261121,Saturday,Tottenham Court Road,146122,137338
-20261121,Saturday,Tottenham Hale,25346,21584
+20261121,Saturday,Tooting Bec,9279,8743
+20261121,Saturday,Tooting Broadway,17222,16547
+20261121,Saturday,Tottenham Court Road,146132,137343
+20261121,Saturday,Tottenham Hale,25347,21586
 20261121,Saturday,Totteridge & Whetstone,4275,3659
 20261121,Saturday,Tower Gateway,2647,2677
 20261121,Saturday,Tower Hill,24586,25671
@@ -295823,22 +295823,22 @@ TravelDate,DayOfWeek,Station,EntryTapCount,ExitTapCount
 20261121,Saturday,Upper Holloway,1700,1646
 20261121,Saturday,Upton Park,12392,11796
 20261121,Saturday,Uxbridge,4734,4653
-20261121,Saturday,Vauxhall,44836,39879
-20261121,Saturday,Victoria,84711,85898
+20261121,Saturday,Vauxhall,44838,39882
+20261121,Saturday,Victoria,84711,85904
 20261121,Saturday,W Silvertown,2650,2475
-20261121,Saturday,Walthamstow Central,20301,18833
+20261121,Saturday,Walthamstow Central,20302,18834
 20261121,Saturday,Walthamstow Queens Road,1267,1520
 20261121,Saturday,Wandsworth Road,992,810
 20261121,Saturday,Wanstead,3027,3143
 20261121,Saturday,Wanstead Park,1852,1742
 20261121,Saturday,Wapping,4704,4502
-20261121,Saturday,Warren Street,15742,14274
+20261121,Saturday,Warren Street,15743,14276
 20261121,Saturday,Warwick Avenue,4059,3820
-20261121,Saturday,Waterloo,108555,106657
+20261121,Saturday,Waterloo,108691,106667
 20261121,Saturday,Watford Junction,6294,5090
 20261121,Saturday,Watford Met,2054,2406
 20261121,Saturday,Wembley Central,1195,1223
-20261121,Saturday,Wembley Park,31750,32286
+20261121,Saturday,Wembley Park,31750,32287
 20261121,Saturday,West Acton,1871,1814
 20261121,Saturday,West Brompton,8726,8623
 20261121,Saturday,West Croydon,4918,4497
@@ -295854,15 +295854,15 @@ TravelDate,DayOfWeek,Station,EntryTapCount,ExitTapCount
 20261121,Saturday,West Ruislip,2632,2482
 20261121,Saturday,Westbourne Park,6287,5868
 20261121,Saturday,Westferry,4141,3469
-20261121,Saturday,Westminster,28460,33667
+20261121,Saturday,Westminster,28463,33667
 20261121,Saturday,White City,10745,10846
 20261121,Saturday,White Hart Lane,10236,11735
-20261121,Saturday,Whitechapel,22897,23333
+20261121,Saturday,Whitechapel,22897,23336
 20261121,Saturday,Willesden Green,7435,7202
 20261121,Saturday,Willesden Junction,4773,4622
 20261121,Saturday,Wimbledon,23059,22640
 20261121,Saturday,Wimbledon Park,2392,2432
-20261121,Saturday,Wood Green,660,1501
+20261121,Saturday,Wood Green,660,1502
 20261121,Saturday,Wood Lane,7978,8554
 20261121,Saturday,Wood Street,2884,2636
 20261121,Saturday,Woodford,6888,6554
@@ -295871,3 +295871,3006 @@ TravelDate,DayOfWeek,Station,EntryTapCount,ExitTapCount
 20261121,Saturday,Woolwich Arsenal DLR,5196,4836
 20261121,Saturday,Woolwich Arsenal NR,1810,1397
 20261121,Saturday,Woolwich Elizabeth Line,19672,19061
+20261122,Sunday,Abbey Road DLR,1,0
+20261122,Sunday,Abbey Wood,10788,9649
+20261122,Sunday,Acton Central,6,12
+20261122,Sunday,Acton Main Line,2860,2644
+20261122,Sunday,Acton Town,2719,3204
+20261122,Sunday,Aldgate,4705,5318
+20261122,Sunday,Aldgate East,13445,11751
+20261122,Sunday,All Saints,841,754
+20261122,Sunday,Alperton,1210,1527
+20261122,Sunday,Amersham,1434,1344
+20261122,Sunday,Anerley,758,758
+20261122,Sunday,Angel,11725,12246
+20261122,Sunday,Archway,6622,6605
+20261122,Sunday,Arnos Grove,2925,3018
+20261122,Sunday,Arsenal,5324,5512
+20261122,Sunday,Baker Street,21410,21831
+20261122,Sunday,Balham,8041,8720
+20261122,Sunday,Bank,12596,13866
+20261122,Sunday,Barbican,3890,3877
+20261122,Sunday,Barking,14116,13786
+20261122,Sunday,Barking Riverside,810,760
+20261122,Sunday,Barkingside,941,958
+20261122,Sunday,Barons Court,3372,3229
+20261122,Sunday,Battersea Power Station,14479,12603
+20261122,Sunday,Bayswater,6456,4961
+20261122,Sunday,Beckton,877,863
+20261122,Sunday,Beckton Park,274,253
+20261122,Sunday,Becontree,2477,2506
+20261122,Sunday,Belsize Park,4445,4333
+20261122,Sunday,Bermondsey,7234,7244
+20261122,Sunday,Bethnal Green,11028,10324
+20261122,Sunday,Bethnal Green NR,1212,1318
+20261122,Sunday,Blackfriars,11742,13010
+20261122,Sunday,Blackhorse Road,9236,9120
+20261122,Sunday,Blackwall,1039,950
+20261122,Sunday,Bond Street,54292,56002
+20261122,Sunday,Borough,3321,3485
+20261122,Sunday,Boston Manor,691,866
+20261122,Sunday,Bounds Green,3806,3985
+20261122,Sunday,Bow Church,1543,1543
+20261122,Sunday,Bow Road,4070,4184
+20261122,Sunday,Brent Cross,1937,1823
+20261122,Sunday,Brentwood,1904,1873
+20261122,Sunday,Brixton,24064,24786
+20261122,Sunday,Brockley,3414,3526
+20261122,Sunday,Bromley-by-Bow,3686,3705
+20261122,Sunday,Brondesbury,1861,1775
+20261122,Sunday,Brondesbury Park,826,816
+20261122,Sunday,Bruce Grove,1085,968
+20261122,Sunday,Buckhurst Hill,1331,1334
+20261122,Sunday,Burnham Bucks,471,448
+20261122,Sunday,Burnt Oak,2584,2383
+20261122,Sunday,Bush Hill Park,815,799
+20261122,Sunday,Bushey,545,522
+20261122,Sunday,Caledonian Road,4215,4088
+20261122,Sunday,Caledonian Road & Barnsbury,1168,1208
+20261122,Sunday,Cambridge Heath,835,836
+20261122,Sunday,Camden Road,3093,3730
+20261122,Sunday,Camden Town,24832,24659
+20261122,Sunday,Canada Water,11124,11053
+20261122,Sunday,Canary Wharf,28461,27578
+20261122,Sunday,Canary Wharf DLR,5876,5895
+20261122,Sunday,Canary Wharf Elizabeth Line,14531,15180
+20261122,Sunday,Canning Town,14529,13847
+20261122,Sunday,Cannon Street,2182,2032
+20261122,Sunday,Canonbury,2748,2852
+20261122,Sunday,Canons Park,2032,2012
+20261122,Sunday,Chadwell Heath,4116,3934
+20261122,Sunday,Chalfont & Latimer,780,759
+20261122,Sunday,Chalk Farm,5877,4746
+20261122,Sunday,Chancery Lane,2884,3089
+20261122,Sunday,Charing Cross,18866,16855
+20261122,Sunday,Chesham,680,628
+20261122,Sunday,Cheshunt,1546,1674
+20261122,Sunday,Chigwell,185,195
+20261122,Sunday,Chingford,1609,1785
+20261122,Sunday,Chiswick Park,1078,1448
+20261122,Sunday,Chorleywood,604,584
+20261122,Sunday,Clapham Common,8064,8595
+20261122,Sunday,Clapham High Street,1300,1343
+20261122,Sunday,Clapham Junction,15212,15291
+20261122,Sunday,Clapham North,4689,5110
+20261122,Sunday,Clapham South,5665,6260
+20261122,Sunday,Clapton,1632,1661
+20261122,Sunday,Cockfosters,1794,1879
+20261122,Sunday,Colindale,6035,5880
+20261122,Sunday,Colliers Wood,5112,5127
+20261122,Sunday,Covent Garden,18178,21000
+20261122,Sunday,Crossharbour,2054,1852
+20261122,Sunday,Crouch Hill,686,745
+20261122,Sunday,Croxley,474,495
+20261122,Sunday,Crystal Palace,2052,1980
+20261122,Sunday,Custom House DLR,2657,1733
+20261122,Sunday,Custom House Elizabeth Line,7642,7954
+20261122,Sunday,Cutty Sark,5553,4677
+20261122,Sunday,Cyprus,472,411
+20261122,Sunday,Dagenham East,2144,1933
+20261122,Sunday,Dagenham Heathway,4035,4007
+20261122,Sunday,Dalston Junction,6107,6522
+20261122,Sunday,Dalston Kingsland,4853,4755
+20261122,Sunday,Debden,1207,1210
+20261122,Sunday,Denmark Hill,2879,2892
+20261122,Sunday,Deptford Bridge,1720,1551
+20261122,Sunday,Devons Road,1663,1507
+20261122,Sunday,Dollis Hill,3482,3132
+20261122,Sunday,Ealing Broadway,16598,17394
+20261122,Sunday,Ealing Common,1017,1141
+20261122,Sunday,Earls Court,18600,17584
+20261122,Sunday,East Acton,2881,2803
+20261122,Sunday,East Finchley,4539,4676
+20261122,Sunday,East Ham,11421,11024
+20261122,Sunday,East India,1805,1601
+20261122,Sunday,East Putney,6756,6438
+20261122,Sunday,Eastcote,1140,1270
+20261122,Sunday,Edgware,4161,4042
+20261122,Sunday,Edgware Road B,3436,3693
+20261122,Sunday,Edgware Road C&H,7014,6264
+20261122,Sunday,Edmonton Green,2073,2423
+20261122,Sunday,Elephant & Castle,12581,12778
+20261122,Sunday,Elm Park,2059,2124
+20261122,Sunday,Elverson Road,947,871
+20261122,Sunday,Embankment,20959,19814
+20261122,Sunday,Emerson Park,130,91
+20261122,Sunday,Enfield Town,1481,1601
+20261122,Sunday,Epping,2267,2400
+20261122,Sunday,Euston,39473,40282
+20261122,Sunday,Euston NR,4714,5059
+20261122,Sunday,Euston Square,10140,10470
+20261122,Sunday,Fairlop,752,741
+20261122,Sunday,Farringdon,26912,24173
+20261122,Sunday,Finchley Central,4240,4268
+20261122,Sunday,Finchley Road,7754,7489
+20261122,Sunday,Finchley Road & Frognal,1384,1387
+20261122,Sunday,Finsbury Park,21478,21362
+20261122,Sunday,Forest Gate,5939,5847
+20261122,Sunday,Forest Hill,3437,3450
+20261122,Sunday,Fulham Broadway,6651,6364
+20261122,Sunday,Gallions Reach,1228,1116
+20261122,Sunday,Gants Hill,4360,4162
+20261122,Sunday,Gidea Park,2198,2240
+20261122,Sunday,Gloucester Road,12833,11392
+20261122,Sunday,Golders Green,6116,6158
+20261122,Sunday,Goldhawk Road,2024,2079
+20261122,Sunday,Goodge Street,2858,2969
+20261122,Sunday,Goodmayes,3677,3571
+20261122,Sunday,Gospel Oak,2371,2281
+20261122,Sunday,Grange Hill,189,182
+20261122,Sunday,Great Portland Street,4549,4029
+20261122,Sunday,Green Park,29474,33076
+20261122,Sunday,Greenford,2760,2555
+20261122,Sunday,Greenwich,4013,4018
+20261122,Sunday,Gunnersbury,3636,2976
+20261122,Sunday,Hackney Central,5405,5449
+20261122,Sunday,Hackney Downs,1881,2019
+20261122,Sunday,Hackney Wick,4298,4275
+20261122,Sunday,Haggerston,3162,3483
+20261122,Sunday,Hainault,2051,2070
+20261122,Sunday,Hammersmith C&H,9941,9314
+20261122,Sunday,Hammersmith D&P,19371,18357
+20261122,Sunday,Hampstead,4563,5057
+20261122,Sunday,Hampstead Heath,2926,3159
+20261122,Sunday,Hanger Lane,3150,2807
+20261122,Sunday,Hanwell,1577,1320
+20261122,Sunday,Harlesden,3,6
+20261122,Sunday,Harold Wood,2455,2262
+20261122,Sunday,Harringay Green Lanes,1304,1266
+20261122,Sunday,Harrow & Wealdstone,1746,1680
+20261122,Sunday,Harrow-on-the-Hill,8847,8978
+20261122,Sunday,Hatton Cross,2263,2756
+20261122,Sunday,Hayes & Harlington,8278,8634
+20261122,Sunday,Heathrow T2&3 TfL Rail/HEx,11575,10538
+20261122,Sunday,Heathrow T4 TfL Rail/HEx,3833,3162
+20261122,Sunday,Heathrow T5 TfL Rail/HEx,7277,7322
+20261122,Sunday,Heathrow Terminal 4,2405,1528
+20261122,Sunday,Heathrow Terminal 5,5669,3286
+20261122,Sunday,Heathrow Terminals 2&3,6893,4495
+20261122,Sunday,Hendon Central,4512,4108
+20261122,Sunday,Heron Quays,3456,3629
+20261122,Sunday,High Barnet,2883,2998
+20261122,Sunday,High Street Kensington,11163,10311
+20261122,Sunday,Highams Park,1711,1995
+20261122,Sunday,Highbury & Islington,18629,20370
+20261122,Sunday,Highgate,4092,4451
+20261122,Sunday,Hillingdon,709,802
+20261122,Sunday,Holborn,15109,15249
+20261122,Sunday,Holland Park,2814,2717
+20261122,Sunday,Holloway Road,3998,4879
+20261122,Sunday,Homerton,3583,3596
+20261122,Sunday,Honor Oak Park,2172,2240
+20261122,Sunday,Hornchurch,1109,1190
+20261122,Sunday,Hounslow Central,1785,2168
+20261122,Sunday,Hounslow East,2071,2635
+20261122,Sunday,Hounslow West,1833,2143
+20261122,Sunday,Hoxton,4386,5212
+20261122,Sunday,Hyde Park Corner,7620,8176
+20261122,Sunday,Ickenham,470,485
+20261122,Sunday,Ilford,10684,10897
+20261122,Sunday,Imperial Wharf,1774,1565
+20261122,Sunday,Island Gardens,1947,1538
+20261122,Sunday,Iver,153,141
+20261122,Sunday,Kennington,4990,5416
+20261122,Sunday,Kensal Green,1,13
+20261122,Sunday,Kensal Rise,2119,2054
+20261122,Sunday,Kensington Olympia,2093,1983
+20261122,Sunday,Kentish Town,6980,7477
+20261122,Sunday,Kentish Town West,1460,1461
+20261122,Sunday,Kew Gardens,2939,2931
+20261122,Sunday,Kilburn,5867,5881
+20261122,Sunday,Kilburn High Road,0,1
+20261122,Sunday,Kilburn Park,2978,2858
+20261122,Sunday,King George V,1005,876
+20261122,Sunday,Kings Cross St Pancras,101870,103836
+20261122,Sunday,Kingsbury,3228,3282
+20261122,Sunday,Knightsbridge,20362,17141
+20261122,Sunday,Ladbroke Grove,7962,7244
+20261122,Sunday,Lambeth North,3086,2785
+20261122,Sunday,Lancaster Gate,4102,4047
+20261122,Sunday,Langdon Park,1901,1778
+20261122,Sunday,Langley Berks,431,413
+20261122,Sunday,Latimer Road,1815,1776
+20261122,Sunday,Leicester Square,37462,33062
+20261122,Sunday,Lewisham DLR,4220,3614
+20261122,Sunday,Leyton,8312,8205
+20261122,Sunday,Leyton Midland Road,1192,1187
+20261122,Sunday,Leytonstone,6461,6494
+20261122,Sunday,Leytonstone High Road,971,959
+20261122,Sunday,Limehouse DLR,4107,3945
+20261122,Sunday,Liverpool St NR,20325,16715
+20261122,Sunday,Liverpool Street,50176,52949
+20261122,Sunday,London Bridge,72328,66207
+20261122,Sunday,London City Airport,2302,2352
+20261122,Sunday,London Fields,1459,1634
+20261122,Sunday,Loughton,2165,2268
+20261122,Sunday,Maida Vale,2615,2635
+20261122,Sunday,Maidenhead,1203,1225
+20261122,Sunday,Manor House,5550,6142
+20261122,Sunday,Manor Park,4222,4057
+20261122,Sunday,Mansion House,2368,2407
+20261122,Sunday,Marble Arch,16611,16163
+20261122,Sunday,Maryland,3878,3853
+20261122,Sunday,Marylebone,8423,8828
+20261122,Sunday,Mile End,10418,10655
+20261122,Sunday,Mill Hill East,993,1055
+20261122,Sunday,Monument,9469,8615
+20261122,Sunday,Moor Park,370,1305
+20261122,Sunday,Moorgate,10112,11789
+20261122,Sunday,Morden,8154,8518
+20261122,Sunday,Mornington Crescent,2330,1903
+20261122,Sunday,Mudchute,1388,1191
+20261122,Sunday,Neasden,2402,2244
+20261122,Sunday,New Cross,2092,2228
+20261122,Sunday,New Cross Gate,3968,4058
+20261122,Sunday,Newbury Park,2874,2741
+20261122,Sunday,Nine Elms,4900,4884
+20261122,Sunday,North Acton,5837,6004
+20261122,Sunday,North Ealing,191,233
+20261122,Sunday,North Greenwich,28967,30365
+20261122,Sunday,North Harrow,1382,1234
+20261122,Sunday,Northfields,1362,1571
+20261122,Sunday,Northolt,3921,3618
+20261122,Sunday,Northwick Park,2696,2631
+20261122,Sunday,Northwood,1605,1656
+20261122,Sunday,Northwood Hills,1114,1131
+20261122,Sunday,Norwood Junction,3388,3126
+20261122,Sunday,Notting Hill Gate,16601,18726
+20261122,Sunday,Oakwood,2068,2342
+20261122,Sunday,Old Street,12315,11535
+20261122,Sunday,Osterley,943,1022
+20261122,Sunday,Oval,4323,4716
+20261122,Sunday,Oxford Circus,55663,62129
+20261122,Sunday,Paddington,41367,40192
+20261122,Sunday,Paddington EL,26535,24831
+20261122,Sunday,Park Royal,682,731
+20261122,Sunday,Parsons Green,4392,4465
+20261122,Sunday,Peckham Rye,5182,5460
+20261122,Sunday,Penge West,668,663
+20261122,Sunday,Perivale,1599,1592
+20261122,Sunday,Piccadilly Circus,35071,31356
+20261122,Sunday,Pimlico,7276,7746
+20261122,Sunday,Pinner,1967,1863
+20261122,Sunday,Plaistow,4449,4667
+20261122,Sunday,Pontoon Dock DLR,1983,1878
+20261122,Sunday,Poplar,706,613
+20261122,Sunday,Preston Road,2342,2328
+20261122,Sunday,Prince Regent,528,516
+20261122,Sunday,Pudding Mill Lane,3336,3076
+20261122,Sunday,Putney Bridge,4747,5435
+20261122,Sunday,Queens Park,4478,5345
+20261122,Sunday,Queens Rd Peckham,2694,2773
+20261122,Sunday,Queensbury,2616,2551
+20261122,Sunday,Queensway,7572,8304
+20261122,Sunday,Ravenscourt Park,1975,2037
+20261122,Sunday,Rayners Lane,2071,2326
+20261122,Sunday,Reading,1169,1226
+20261122,Sunday,Rectory Road,992,1079
+20261122,Sunday,Redbridge,1952,1856
+20261122,Sunday,Regents Park,1221,1759
+20261122,Sunday,Richmond,10803,10333
+20261122,Sunday,Rickmansworth,1169,1179
+20261122,Sunday,Roding Valley,115,119
+20261122,Sunday,Romford,8154,8572
+20261122,Sunday,Rotherhithe,1965,1968
+20261122,Sunday,Royal Albert,831,720
+20261122,Sunday,Royal Oak,2618,2544
+20261122,Sunday,Royal Victoria,1397,1133
+20261122,Sunday,Ruislip,820,882
+20261122,Sunday,Ruislip Gardens,677,665
+20261122,Sunday,Ruislip Manor,751,905
+20261122,Sunday,Russell Square,7767,7829
+20261122,Sunday,Seven Kings,3602,3205
+20261122,Sunday,Seven Sisters,13054,12128
+20261122,Sunday,Shadwell DLR,4182,4261
+20261122,Sunday,Shadwell LO,4589,4575
+20261122,Sunday,Shenfield,1825,1967
+20261122,Sunday,Shepherds Bush,16267,15114
+20261122,Sunday,Shepherds Bush LO,5628,5795
+20261122,Sunday,Shepherds Bush Market,3900,3834
+20261122,Sunday,Shoreditch High Street,6824,7122
+20261122,Sunday,Silver Street,1525,1491
+20261122,Sunday,Sloane Square,19622,20196
+20261122,Sunday,Slough,1847,1778
+20261122,Sunday,Snaresbrook,1576,1473
+20261122,Sunday,South Acton,4,0
+20261122,Sunday,South Ealing,1015,1310
+20261122,Sunday,South Harrow,853,1079
+20261122,Sunday,South Kensington,33990,33949
+20261122,Sunday,South Quay,2289,2120
+20261122,Sunday,South Ruislip,1356,1326
+20261122,Sunday,South Tottenham,1095,1135
+20261122,Sunday,South Wimbledon,3488,3533
+20261122,Sunday,South Woodford,3317,3533
+20261122,Sunday,Southall,7212,6869
+20261122,Sunday,Southbury,780,862
+20261122,Sunday,Southfields,4330,4415
+20261122,Sunday,Southgate,3135,3720
+20261122,Sunday,Southwark,6150,6301
+20261122,Sunday,St James Street,1244,1379
+20261122,Sunday,St James's Park,7281,8601
+20261122,Sunday,St Johns Wood,5419,5613
+20261122,Sunday,St Pauls,6557,5912
+20261122,Sunday,Stamford Brook,1867,1880
+20261122,Sunday,Stamford Hill,532,500
+20261122,Sunday,Stanmore,3436,3704
+20261122,Sunday,Stepney Green,3926,4192
+20261122,Sunday,Stockwell,7967,7571
+20261122,Sunday,Stoke Newington,1347,1414
+20261122,Sunday,Stratford,62794,63191
+20261122,Sunday,Stratford International,8,0
+20261122,Sunday,Sudbury Hill,670,793
+20261122,Sunday,Sudbury Town,698,789
+20261122,Sunday,Surrey Quays,4464,4397
+20261122,Sunday,Swiss Cottage,4894,4863
+20261122,Sunday,Sydenham SR,2563,2610
+20261122,Sunday,Taplow,187,193
+20261122,Sunday,Temple,4874,4710
+20261122,Sunday,Theobalds Grove,455,493
+20261122,Sunday,Theydon Bois,674,735
+20261122,Sunday,Tooting Bec,5922,6350
+20261122,Sunday,Tooting Broadway,10643,10833
+20261122,Sunday,Tottenham Court Road,77017,74253
+20261122,Sunday,Tottenham Hale,15688,16227
+20261122,Sunday,Totteridge & Whetstone,1848,1909
+20261122,Sunday,Tower Gateway,1980,1907
+20261122,Sunday,Tower Hill,19488,19898
+20261122,Sunday,Tufnell Park,3113,3182
+20261122,Sunday,Turkey Street,623,647
+20261122,Sunday,Turnham Green,5228,5008
+20261122,Sunday,Turnpike Lane,6881,7597
+20261122,Sunday,Twyford,304,259
+20261122,Sunday,Upminster,2854,2948
+20261122,Sunday,Upminster Bridge,469,480
+20261122,Sunday,Upney,1791,1645
+20261122,Sunday,Upper Holloway,1024,978
+20261122,Sunday,Upton Park,9744,9526
+20261122,Sunday,Uxbridge,2803,2874
+20261122,Sunday,Vauxhall,24008,24030
+20261122,Sunday,Victoria,47452,48278
+20261122,Sunday,W Silvertown,1742,1491
+20261122,Sunday,Walthamstow Central,14223,14114
+20261122,Sunday,Walthamstow Queens Road,799,821
+20261122,Sunday,Wandsworth Road,529,518
+20261122,Sunday,Wanstead,1893,1977
+20261122,Sunday,Wanstead Park,1090,1100
+20261122,Sunday,Wapping,2678,2589
+20261122,Sunday,Warren Street,8404,9111
+20261122,Sunday,Warwick Avenue,2733,3011
+20261122,Sunday,Waterloo,53440,56564
+20261122,Sunday,Watford High Street,0,1
+20261122,Sunday,Watford Junction,3159,2802
+20261122,Sunday,Watford Met,1256,1266
+20261122,Sunday,Wembley Park,23551,23434
+20261122,Sunday,West Acton,1075,1079
+20261122,Sunday,West Brompton,3933,3666
+20261122,Sunday,West Croydon,2944,2672
+20261122,Sunday,West Drayton,2955,1868
+20261122,Sunday,West Ealing,2205,2237
+20261122,Sunday,West Finchley,1208,1142
+20261122,Sunday,West Ham,3350,3292
+20261122,Sunday,West Hampstead,7382,7175
+20261122,Sunday,West Hampstead LO,3760,3817
+20261122,Sunday,West Harrow,645,738
+20261122,Sunday,West India Quay,1031,1094
+20261122,Sunday,West Kensington,4679,4592
+20261122,Sunday,West Ruislip,1342,1357
+20261122,Sunday,Westbourne Park,4250,4092
+20261122,Sunday,Westferry,3050,2600
+20261122,Sunday,Westminster,20227,22612
+20261122,Sunday,White City,6426,6559
+20261122,Sunday,White Hart Lane,1196,1198
+20261122,Sunday,Whitechapel,16287,15929
+20261122,Sunday,Willesden Green,5573,5703
+20261122,Sunday,Willesden Junction,2594,2527
+20261122,Sunday,Wimbledon,16146,15722
+20261122,Sunday,Wimbledon Park,1586,1703
+20261122,Sunday,Wood Green,7598,7621
+20261122,Sunday,Wood Lane,5504,5985
+20261122,Sunday,Wood Street,1436,1716
+20261122,Sunday,Woodford,3927,3807
+20261122,Sunday,Woodgrange Park,778,718
+20261122,Sunday,Woodside Park,2215,1906
+20261122,Sunday,Woolwich Arsenal DLR,4037,4350
+20261122,Sunday,Woolwich Arsenal NR,1119,945
+20261122,Sunday,Woolwich Elizabeth Line,13315,13035
+20261123,Monday,Abbey Road DLR,913,954
+20261123,Monday,Abbey Wood,19358,18305
+20261123,Monday,Acton Central,2284,2293
+20261123,Monday,Acton Main Line,4590,4379
+20261123,Monday,Acton Town,6863,7091
+20261123,Monday,Aldgate,10418,11449
+20261123,Monday,Aldgate East,17430,16780
+20261123,Monday,All Saints,1535,1444
+20261123,Monday,Alperton,3200,3541
+20261123,Monday,Amersham,3276,3099
+20261123,Monday,Anerley,1333,1191
+20261123,Monday,Angel,16203,17300
+20261123,Monday,Archway,10523,10195
+20261123,Monday,Arnos Grove,4623,4515
+20261123,Monday,Arsenal,3195,3205
+20261123,Monday,Baker Street,33873,34329
+20261123,Monday,Balham,14572,14873
+20261123,Monday,Bank,55767,58074
+20261123,Monday,Barbican,9539,9463
+20261123,Monday,Barking,23908,24137
+20261123,Monday,Barking Riverside,1892,1536
+20261123,Monday,Barkingside,1862,1980
+20261123,Monday,Barons Court,6743,6383
+20261123,Monday,Battersea Power Station,13243,12387
+20261123,Monday,Bayswater,6127,5639
+20261123,Monday,Beckton,1818,1746
+20261123,Monday,Beckton Park,675,582
+20261123,Monday,Becontree,5135,5125
+20261123,Monday,Belsize Park,8186,8314
+20261123,Monday,Bermondsey,10461,10346
+20261123,Monday,Bethnal Green,13081,12664
+20261123,Monday,Bethnal Green NR,2460,2662
+20261123,Monday,Blackfriars,19643,16123
+20261123,Monday,Blackhorse Road,13653,13065
+20261123,Monday,Blackwall,1631,1430
+20261123,Monday,Bond Street,70852,71554
+20261123,Monday,Borough,5691,5703
+20261123,Monday,Boston Manor,1894,1986
+20261123,Monday,Bounds Green,5913,6036
+20261123,Monday,Bow Church,2276,2161
+20261123,Monday,Bow Road,5627,5723
+20261123,Monday,Brent Cross,3032,2986
+20261123,Monday,Brentwood,4772,5101
+20261123,Monday,Brixton,27831,28131
+20261123,Monday,Brockley,4769,5039
+20261123,Monday,Bromley-by-Bow,6146,6028
+20261123,Monday,Brondesbury,3610,3437
+20261123,Monday,Brondesbury Park,1722,1701
+20261123,Monday,Bruce Grove,2335,2000
+20261123,Monday,Buckhurst Hill,2804,2893
+20261123,Monday,Burnham Bucks,1204,1203
+20261123,Monday,Burnt Oak,4489,4564
+20261123,Monday,Bush Hill Park,2096,1895
+20261123,Monday,Bushey,1962,1937
+20261123,Monday,Caledonian Road,6232,6060
+20261123,Monday,Caledonian Road & Barnsbury,2176,2302
+20261123,Monday,Cambridge Heath,1258,1368
+20261123,Monday,Camden Road,5435,5752
+20261123,Monday,Camden Town,20585,21372
+20261123,Monday,Canada Water,13012,12996
+20261123,Monday,Canary Wharf,53020,55079
+20261123,Monday,Canary Wharf DLR,10616,10720
+20261123,Monday,Canary Wharf Elizabeth Line,29206,30153
+20261123,Monday,Canning Town,16826,16922
+20261123,Monday,Cannon Street,7963,7154
+20261123,Monday,Canonbury,3945,3771
+20261123,Monday,Canons Park,3372,3324
+20261123,Monday,Carpenders Park,1972,2029
+20261123,Monday,Chadwell Heath,7851,7220
+20261123,Monday,Chalfont & Latimer,1854,1717
+20261123,Monday,Chalk Farm,5977,5567
+20261123,Monday,Chancery Lane,13613,13756
+20261123,Monday,Charing Cross,22454,21367
+20261123,Monday,Chesham,1465,1439
+20261123,Monday,Cheshunt,2957,2979
+20261123,Monday,Chigwell,656,574
+20261123,Monday,Chingford,3372,3325
+20261123,Monday,Chiswick Park,2720,3029
+20261123,Monday,Chorleywood,1225,1143
+20261123,Monday,Clapham Common,9626,10973
+20261123,Monday,Clapham High Street,1893,1904
+20261123,Monday,Clapham Junction,26837,26730
+20261123,Monday,Clapham North,5913,6694
+20261123,Monday,Clapham South,9176,9325
+20261123,Monday,Clapton,2957,2846
+20261123,Monday,Cockfosters,1935,2036
+20261123,Monday,Colindale,9983,9839
+20261123,Monday,Colliers Wood,8157,7929
+20261123,Monday,Covent Garden,16259,18074
+20261123,Monday,Crossharbour,3189,2973
+20261123,Monday,Crouch Hill,1118,1108
+20261123,Monday,Croxley,1417,1424
+20261123,Monday,Crystal Palace,3686,4068
+20261123,Monday,Custom House DLR,4154,2787
+20261123,Monday,Custom House Elizabeth Line,12563,12595
+20261123,Monday,Cutty Sark,7553,7059
+20261123,Monday,Cyprus,2380,2271
+20261123,Monday,Dagenham East,4806,4720
+20261123,Monday,Dagenham Heathway,7520,7896
+20261123,Monday,Dalston Junction,6826,7160
+20261123,Monday,Dalston Kingsland,7113,7072
+20261123,Monday,Debden,3188,2998
+20261123,Monday,Denmark Hill,9391,9761
+20261123,Monday,Deptford Bridge,2367,2224
+20261123,Monday,Devons Road,2504,2325
+20261123,Monday,Dollis Hill,5431,4958
+20261123,Monday,Ealing Broadway,23495,24755
+20261123,Monday,Ealing Common,2490,2434
+20261123,Monday,Earls Court,24945,24810
+20261123,Monday,East Acton,5455,5519
+20261123,Monday,East Finchley,8479,8412
+20261123,Monday,East Ham,17720,17404
+20261123,Monday,East India,4572,4425
+20261123,Monday,East Putney,8162,8209
+20261123,Monday,Eastcote,3460,3394
+20261123,Monday,Edgware,6839,7312
+20261123,Monday,Edgware Road B,5251,5842
+20261123,Monday,Edgware Road C&H,9757,9173
+20261123,Monday,Edmonton Green,5805,5665
+20261123,Monday,Elephant & Castle,19157,18424
+20261123,Monday,Elm Park,4806,4899
+20261123,Monday,Elverson Road,1132,879
+20261123,Monday,Embankment,24687,24131
+20261123,Monday,Emerson Park,449,285
+20261123,Monday,Enfield Town,3939,3782
+20261123,Monday,Epping,4414,4398
+20261123,Monday,Euston,47841,47442
+20261123,Monday,Euston NR,15679,16248
+20261123,Monday,Euston Square,20722,21954
+20261123,Monday,Fairlop,1473,1410
+20261123,Monday,Farringdon,66564,65187
+20261123,Monday,Finchley Central,6830,6808
+20261123,Monday,Finchley Road,11518,11346
+20261123,Monday,Finchley Road & Frognal,2856,2785
+20261123,Monday,Finsbury Park,27669,26722
+20261123,Monday,Forest Gate,9631,9439
+20261123,Monday,Forest Hill,5968,5941
+20261123,Monday,Fulham Broadway,9169,9647
+20261123,Monday,Gallions Reach,1946,1775
+20261123,Monday,Gants Hill,7599,7205
+20261123,Monday,Gidea Park,4812,4627
+20261123,Monday,Gloucester Road,19127,18080
+20261123,Monday,Golders Green,9307,9690
+20261123,Monday,Goldhawk Road,2994,3045
+20261123,Monday,Goodge Street,7959,8516
+20261123,Monday,Goodmayes,7251,7079
+20261123,Monday,Gospel Oak,3556,3416
+20261123,Monday,Grange Hill,723,654
+20261123,Monday,Great Portland Street,9682,9894
+20261123,Monday,Green Park,43495,50596
+20261123,Monday,Greenford,4795,4890
+20261123,Monday,Greenwich,5183,4786
+20261123,Monday,Gunnersbury,7347,7507
+20261123,Monday,Hackney Central,6951,7110
+20261123,Monday,Hackney Downs,3482,3559
+20261123,Monday,Hackney Wick,4712,4721
+20261123,Monday,Haggerston,4429,4427
+20261123,Monday,Hainault,4516,4329
+20261123,Monday,Hammersmith C&H,15721,15940
+20261123,Monday,Hammersmith D&P,33285,32149
+20261123,Monday,Hampstead,5495,6347
+20261123,Monday,Hampstead Heath,4936,4908
+20261123,Monday,Hanger Lane,3838,3635
+20261123,Monday,Hanwell,3227,2744
+20261123,Monday,Harlesden,4128,4027
+20261123,Monday,Harold Wood,6405,6197
+20261123,Monday,Harringay Green Lanes,1853,1771
+20261123,Monday,Harrow & Wealdstone,7395,6821
+20261123,Monday,Harrow-on-the-Hill,12606,13491
+20261123,Monday,Hatch End,1136,1132
+20261123,Monday,Hatton Cross,4266,4644
+20261123,Monday,Hayes & Harlington,12830,12579
+20261123,Monday,Headstone Lane,982,906
+20261123,Monday,Heathrow T2&3 TfL Rail/HEx,10431,9620
+20261123,Monday,Heathrow T4 TfL Rail/HEx,3253,2679
+20261123,Monday,Heathrow T5 TfL Rail/HEx,6213,6043
+20261123,Monday,Heathrow Terminal 4,2400,2214
+20261123,Monday,Heathrow Terminal 5,7199,5353
+20261123,Monday,Heathrow Terminals 2&3,8721,7077
+20261123,Monday,Hendon Central,8518,8321
+20261123,Monday,Heron Quays,5883,5706
+20261123,Monday,High Barnet,5592,5528
+20261123,Monday,High Street Kensington,14771,14150
+20261123,Monday,Highams Park,4465,4363
+20261123,Monday,Highbury & Islington,20506,21276
+20261123,Monday,Highgate,6694,6738
+20261123,Monday,Hillingdon,2101,2058
+20261123,Monday,Holborn,28309,30559
+20261123,Monday,Holland Park,4587,4578
+20261123,Monday,Holloway Road,6946,7072
+20261123,Monday,Homerton,6644,6634
+20261123,Monday,Honor Oak Park,3482,3565
+20261123,Monday,Hornchurch,2857,2927
+20261123,Monday,Hounslow Central,4472,4671
+20261123,Monday,Hounslow East,4540,4975
+20261123,Monday,Hounslow West,3823,4002
+20261123,Monday,Hoxton,5186,5475
+20261123,Monday,Hyde Park Corner,8079,8385
+20261123,Monday,Ickenham,1248,1292
+20261123,Monday,Ilford,16581,16999
+20261123,Monday,Imperial Wharf,3857,3892
+20261123,Monday,Island Gardens,2276,1828
+20261123,Monday,Iver,297,284
+20261123,Monday,Kennington,5624,6517
+20261123,Monday,Kensal Green,2993,3019
+20261123,Monday,Kensal Rise,3665,3648
+20261123,Monday,Kensington Olympia,3392,3568
+20261123,Monday,Kentish Town,8860,8797
+20261123,Monday,Kentish Town West,2440,2406
+20261123,Monday,Kenton,2644,2608
+20261123,Monday,Kew Gardens,2952,2758
+20261123,Monday,Kilburn,7979,8286
+20261123,Monday,Kilburn High Road,1151,1184
+20261123,Monday,Kilburn Park,3837,3706
+20261123,Monday,King George V,1728,1551
+20261123,Monday,Kings Cross St Pancras,111625,109208
+20261123,Monday,Kingsbury,5650,5677
+20261123,Monday,Knightsbridge,22497,21266
+20261123,Monday,Ladbroke Grove,8527,8372
+20261123,Monday,Lambeth North,3880,3898
+20261123,Monday,Lancaster Gate,4651,4502
+20261123,Monday,Langdon Park,3017,2570
+20261123,Monday,Langley Berks,899,834
+20261123,Monday,Latimer Road,3368,3249
+20261123,Monday,Leicester Square,38596,33126
+20261123,Monday,Lewisham DLR,6797,6080
+20261123,Monday,Leyton,12033,12016
+20261123,Monday,Leyton Midland Road,2034,2072
+20261123,Monday,Leytonstone,10319,10533
+20261123,Monday,Leytonstone High Road,1484,1404
+20261123,Monday,Limehouse DLR,7493,6792
+20261123,Monday,Liverpool St NR,37963,34176
+20261123,Monday,Liverpool Street,90019,92670
+20261123,Monday,London Bridge,79132,75492
+20261123,Monday,London City Airport,3986,3359
+20261123,Monday,London Fields,2296,2408
+20261123,Monday,Loughton,4022,4174
+20261123,Monday,Maida Vale,4245,4304
+20261123,Monday,Maidenhead,2470,2316
+20261123,Monday,Manor House,7831,8283
+20261123,Monday,Manor Park,6792,6423
+20261123,Monday,Mansion House,6999,7397
+20261123,Monday,Marble Arch,17849,17171
+20261123,Monday,Maryland,6880,6785
+20261123,Monday,Marylebone,12020,12493
+20261123,Monday,Mile End,17089,16680
+20261123,Monday,Mill Hill East,2139,2283
+20261123,Monday,Monument,14329,11725
+20261123,Monday,Moor Park,1358,1667
+20261123,Monday,Moorgate,47163,50684
+20261123,Monday,Morden,13077,12856
+20261123,Monday,Mornington Crescent,3826,3295
+20261123,Monday,Mudchute,1962,1710
+20261123,Monday,Neasden,3971,3635
+20261123,Monday,New Cross,4148,4273
+20261123,Monday,New Cross Gate,5886,6152
+20261123,Monday,Newbury Park,5067,4794
+20261123,Monday,Nine Elms,6513,6194
+20261123,Monday,North Acton,9068,9195
+20261123,Monday,North Ealing,817,786
+20261123,Monday,North Greenwich,23716,25181
+20261123,Monday,North Harrow,2474,2423
+20261123,Monday,North Wembley,2203,2055
+20261123,Monday,Northfields,3509,3727
+20261123,Monday,Northolt,6177,5908
+20261123,Monday,Northwick Park,5193,4943
+20261123,Monday,Northwood,3425,3461
+20261123,Monday,Northwood Hills,2260,2165
+20261123,Monday,Norwood Junction,6351,5845
+20261123,Monday,Notting Hill Gate,17315,18706
+20261123,Monday,Oakwood,3305,3418
+20261123,Monday,Old Street,22081,21736
+20261123,Monday,Osterley,2252,2363
+20261123,Monday,Oval,7205,7182
+20261123,Monday,Oxford Circus,76699,88110
+20261123,Monday,Paddington,42826,42593
+20261123,Monday,Paddington EL,37448,35621
+20261123,Monday,Park Royal,1940,2132
+20261123,Monday,Parsons Green,8390,8562
+20261123,Monday,Peckham Rye,7767,7809
+20261123,Monday,Penge West,843,814
+20261123,Monday,Perivale,2810,2718
+20261123,Monday,Piccadilly Circus,37542,33292
+20261123,Monday,Pimlico,11266,11597
+20261123,Monday,Pinner,3380,3446
+20261123,Monday,Plaistow,7920,7433
+20261123,Monday,Pontoon Dock DLR,2930,2887
+20261123,Monday,Poplar,1375,1345
+20261123,Monday,Preston Road,3833,3882
+20261123,Monday,Prince Regent,956,830
+20261123,Monday,Pudding Mill Lane,1867,1712
+20261123,Monday,Putney Bridge,6264,7089
+20261123,Monday,Queens Park,7385,7209
+20261123,Monday,Queens Rd Peckham,4170,4291
+20261123,Monday,Queensbury,4722,4776
+20261123,Monday,Queensway,8074,9242
+20261123,Monday,Ravenscourt Park,3914,3904
+20261123,Monday,Rayners Lane,5026,4866
+20261123,Monday,Reading,1565,1713
+20261123,Monday,Rectory Road,1988,1899
+20261123,Monday,Redbridge,3245,2959
+20261123,Monday,Regents Park,3136,3658
+20261123,Monday,Richmond,16412,16128
+20261123,Monday,Rickmansworth,2672,2674
+20261123,Monday,Roding Valley,290,263
+20261123,Monday,Romford,15834,16649
+20261123,Monday,Rotherhithe,2205,2031
+20261123,Monday,Royal Albert,1190,1210
+20261123,Monday,Royal Oak,3443,3392
+20261123,Monday,Royal Victoria,1956,1593
+20261123,Monday,Ruislip,2177,2213
+20261123,Monday,Ruislip Gardens,1367,1248
+20261123,Monday,Ruislip Manor,2172,2181
+20261123,Monday,Russell Square,13035,12673
+20261123,Monday,Seven Kings,6446,5883
+20261123,Monday,Seven Sisters,16892,17170
+20261123,Monday,Shadwell DLR,6343,6067
+20261123,Monday,Shadwell LO,5268,5247
+20261123,Monday,Shenfield,3663,3742
+20261123,Monday,Shepherds Bush,19301,18630
+20261123,Monday,Shepherds Bush LO,10091,10464
+20261123,Monday,Shepherds Bush Market,5191,5080
+20261123,Monday,Shoreditch High Street,7878,8322
+20261123,Monday,Silver Street,3821,3506
+20261123,Monday,Sloane Square,23425,23931
+20261123,Monday,Slough,3013,2910
+20261123,Monday,Snaresbrook,2844,2802
+20261123,Monday,South Acton,1161,1047
+20261123,Monday,South Ealing,3310,3396
+20261123,Monday,South Hampstead,852,797
+20261123,Monday,South Harrow,2605,2720
+20261123,Monday,South Kensington,40270,41289
+20261123,Monday,South Kenton,1027,938
+20261123,Monday,South Quay,5077,4859
+20261123,Monday,South Ruislip,2376,2349
+20261123,Monday,South Tottenham,1857,2005
+20261123,Monday,South Wimbledon,5881,5472
+20261123,Monday,South Woodford,6187,6298
+20261123,Monday,Southall,11066,10662
+20261123,Monday,Southbury,1764,1927
+20261123,Monday,Southfields,7495,7036
+20261123,Monday,Southgate,5264,5926
+20261123,Monday,Southwark,12891,13390
+20261123,Monday,St James Street,2375,2441
+20261123,Monday,St James's Park,16344,17054
+20261123,Monday,St Johns Wood,10246,10606
+20261123,Monday,St Pauls,14012,14443
+20261123,Monday,Stamford Brook,3262,3223
+20261123,Monday,Stamford Hill,1178,1080
+20261123,Monday,Stanmore,4845,5057
+20261123,Monday,Star Lane DLR,1466,1406
+20261123,Monday,Stepney Green,8592,8622
+20261123,Monday,Stockwell,11255,9808
+20261123,Monday,Stoke Newington,2231,1964
+20261123,Monday,Stonebridge Park,3988,3831
+20261123,Monday,Stratford,78749,79641
+20261123,Monday,Stratford High Street,850,946
+20261123,Monday,Stratford International,3447,2986
+20261123,Monday,Sudbury Hill,2285,2412
+20261123,Monday,Sudbury Town,2177,1997
+20261123,Monday,Surrey Quays,6390,6092
+20261123,Monday,Swiss Cottage,8722,8967
+20261123,Monday,Sydenham SR,4924,5383
+20261123,Monday,Taplow,341,293
+20261123,Monday,Temple,13826,14047
+20261123,Monday,Theobalds Grove,1145,1093
+20261123,Monday,Theydon Bois,1077,1061
+20261123,Monday,Tooting Bec,9396,9226
+20261123,Monday,Tooting Broadway,17692,18195
+20261123,Monday,Tottenham Court Road,90566,88313
+20261123,Monday,Tottenham Hale,22636,21211
+20261123,Monday,Totteridge & Whetstone,3244,3244
+20261123,Monday,Tower Gateway,2973,2766
+20261123,Monday,Tower Hill,24237,23312
+20261123,Monday,Tufnell Park,4714,4626
+20261123,Monday,Turkey Street,1679,1678
+20261123,Monday,Turnham Green,6723,6878
+20261123,Monday,Turnpike Lane,9875,10787
+20261123,Monday,Twyford,649,525
+20261123,Monday,Upminster,6660,7359
+20261123,Monday,Upminster Bridge,1535,1627
+20261123,Monday,Upney,3701,3385
+20261123,Monday,Upper Holloway,1948,1881
+20261123,Monday,Upton Park,14648,14107
+20261123,Monday,Uxbridge,8750,8671
+20261123,Monday,Vauxhall,34810,32933
+20261123,Monday,Victoria,82037,88780
+20261123,Monday,W Silvertown,2961,2867
+20261123,Monday,Walthamstow Central,20207,20205
+20261123,Monday,Walthamstow Queens Road,1325,1427
+20261123,Monday,Wandsworth Road,954,856
+20261123,Monday,Wanstead,2898,2879
+20261123,Monday,Wanstead Park,1901,1929
+20261123,Monday,Wapping,2788,2771
+20261123,Monday,Warren Street,23378,24737
+20261123,Monday,Warwick Avenue,4476,4465
+20261123,Monday,Waterloo,89611,90229
+20261123,Monday,Watford High Street,2115,2029
+20261123,Monday,Watford Junction,6867,6745
+20261123,Monday,Watford Met,2777,2789
+20261123,Monday,Wembley Central,7105,7615
+20261123,Monday,Wembley Park,25703,24732
+20261123,Monday,West Acton,1584,1515
+20261123,Monday,West Brompton,5926,6310
+20261123,Monday,West Croydon,6403,5974
+20261123,Monday,West Drayton,5550,5191
+20261123,Monday,West Ealing,4302,3754
+20261123,Monday,West Finchley,2261,2130
+20261123,Monday,West Ham,8278,7727
+20261123,Monday,West Hampstead,12503,12258
+20261123,Monday,West Hampstead LO,6977,6744
+20261123,Monday,West Harrow,1562,1408
+20261123,Monday,West India Quay,992,1030
+20261123,Monday,West Kensington,5763,5726
+20261123,Monday,West Ruislip,1812,1807
+20261123,Monday,Westbourne Park,6212,5919
+20261123,Monday,Westferry,4117,3624
+20261123,Monday,Westminster,28974,31332
+20261123,Monday,White City,13065,12892
+20261123,Monday,White Hart Lane,3188,3081
+20261123,Monday,Whitechapel,28727,28377
+20261123,Monday,Willesden Green,8263,8413
+20261123,Monday,Willesden Junction,6792,6644
+20261123,Monday,Wimbledon,23983,24422
+20261123,Monday,Wimbledon Park,2728,2662
+20261123,Monday,Wood Green,13416,12555
+20261123,Monday,Wood Lane,8357,9010
+20261123,Monday,Wood Street,3217,3311
+20261123,Monday,Woodford,6949,6776
+20261123,Monday,Woodgrange Park,1306,1183
+20261123,Monday,Woodside Park,4134,3552
+20261123,Monday,Woolwich Arsenal DLR,5963,6532
+20261123,Monday,Woolwich Arsenal NR,1878,1677
+20261123,Monday,Woolwich Elizabeth Line,20711,20536
+20261124,Tuesday,Abbey Road DLR,1013,1039
+20261124,Tuesday,Abbey Wood,21362,20407
+20261124,Tuesday,Acton Central,2404,2432
+20261124,Tuesday,Acton Main Line,4907,4889
+20261124,Tuesday,Acton Town,7556,7588
+20261124,Tuesday,Aldgate,12819,15171
+20261124,Tuesday,Aldgate East,20115,18777
+20261124,Tuesday,All Saints,1568,1445
+20261124,Tuesday,Alperton,3344,3726
+20261124,Tuesday,Amersham,3880,3797
+20261124,Tuesday,Anerley,1349,963
+20261124,Tuesday,Angel,20014,21217
+20261124,Tuesday,Archway,12085,11553
+20261124,Tuesday,Arnos Grove,5574,5296
+20261124,Tuesday,Arsenal,12198,13887
+20261124,Tuesday,Baker Street,39062,40066
+20261124,Tuesday,Balham,16672,16656
+20261124,Tuesday,Bank,71590,75547
+20261124,Tuesday,Barbican,10845,11138
+20261124,Tuesday,Barking,24805,24738
+20261124,Tuesday,Barking Riverside,1992,1674
+20261124,Tuesday,Barkingside,1994,2074
+20261124,Tuesday,Barons Court,7666,7249
+20261124,Tuesday,Battersea Power Station,14979,14113
+20261124,Tuesday,Bayswater,6624,5874
+20261124,Tuesday,Beckton,1941,1764
+20261124,Tuesday,Beckton Park,737,637
+20261124,Tuesday,Becontree,5335,5086
+20261124,Tuesday,Belsize Park,9088,9097
+20261124,Tuesday,Bermondsey,10988,11068
+20261124,Tuesday,Bethnal Green,14816,14007
+20261124,Tuesday,Bethnal Green NR,2488,2737
+20261124,Tuesday,Blackfriars,21335,20401
+20261124,Tuesday,Blackhorse Road,15179,14515
+20261124,Tuesday,Blackwall,1723,1561
+20261124,Tuesday,Bond Street,78808,79791
+20261124,Tuesday,Borough,6954,7163
+20261124,Tuesday,Boston Manor,2196,2177
+20261124,Tuesday,Bounds Green,6964,6955
+20261124,Tuesday,Bow Church,2398,2182
+20261124,Tuesday,Bow Road,6596,6581
+20261124,Tuesday,Brent Cross,3246,3171
+20261124,Tuesday,Brentwood,5565,5396
+20261124,Tuesday,Brixton,34534,33527
+20261124,Tuesday,Brockley,5462,5719
+20261124,Tuesday,Bromley-by-Bow,6509,6397
+20261124,Tuesday,Brondesbury,3846,3687
+20261124,Tuesday,Brondesbury Park,1759,1817
+20261124,Tuesday,Bruce Grove,2366,2028
+20261124,Tuesday,Buckhurst Hill,3134,3179
+20261124,Tuesday,Burnham Bucks,1389,1400
+20261124,Tuesday,Burnt Oak,4782,4540
+20261124,Tuesday,Bush Hill Park,2377,2042
+20261124,Tuesday,Bushey,2330,2244
+20261124,Tuesday,Caledonian Road,8312,7632
+20261124,Tuesday,Caledonian Road & Barnsbury,2480,2617
+20261124,Tuesday,Cambridge Heath,1471,1519
+20261124,Tuesday,Camden Road,5919,6420
+20261124,Tuesday,Camden Town,21626,22202
+20261124,Tuesday,Canada Water,13973,13894
+20261124,Tuesday,Canary Wharf,61795,63133
+20261124,Tuesday,Canary Wharf DLR,11921,12109
+20261124,Tuesday,Canary Wharf Elizabeth Line,34488,34699
+20261124,Tuesday,Canning Town,18180,18161
+20261124,Tuesday,Cannon Street,10092,9238
+20261124,Tuesday,Canonbury,4985,4518
+20261124,Tuesday,Canons Park,3669,3743
+20261124,Tuesday,Carpenders Park,2156,2121
+20261124,Tuesday,Chadwell Heath,8249,7777
+20261124,Tuesday,Chalfont & Latimer,2255,2279
+20261124,Tuesday,Chalk Farm,6874,6120
+20261124,Tuesday,Chancery Lane,16546,17141
+20261124,Tuesday,Charing Cross,25817,24416
+20261124,Tuesday,Chesham,1840,1690
+20261124,Tuesday,Cheshunt,3480,3557
+20261124,Tuesday,Chigwell,659,588
+20261124,Tuesday,Chingford,4028,3935
+20261124,Tuesday,Chiswick Park,3194,3537
+20261124,Tuesday,Chorleywood,1471,1308
+20261124,Tuesday,Clapham Common,10952,12819
+20261124,Tuesday,Clapham High Street,2212,2105
+20261124,Tuesday,Clapham Junction,30830,30055
+20261124,Tuesday,Clapham North,6460,7679
+20261124,Tuesday,Clapham South,10412,10883
+20261124,Tuesday,Clapton,3355,3221
+20261124,Tuesday,Cockfosters,2673,2723
+20261124,Tuesday,Colindale,11203,10788
+20261124,Tuesday,Colliers Wood,8994,9215
+20261124,Tuesday,Covent Garden,17879,19995
+20261124,Tuesday,Crossharbour,3519,3177
+20261124,Tuesday,Crouch Hill,1209,1203
+20261124,Tuesday,Croxley,1778,1796
+20261124,Tuesday,Crystal Palace,4339,4854
+20261124,Tuesday,Custom House DLR,4620,3478
+20261124,Tuesday,Custom House Elizabeth Line,15238,15262
+20261124,Tuesday,Cutty Sark,7842,7372
+20261124,Tuesday,Cyprus,2324,2161
+20261124,Tuesday,Dagenham East,5071,4660
+20261124,Tuesday,Dagenham Heathway,8527,8439
+20261124,Tuesday,Dalston Junction,7593,7918
+20261124,Tuesday,Dalston Kingsland,7340,6904
+20261124,Tuesday,Debden,3460,3377
+20261124,Tuesday,Denmark Hill,10373,10438
+20261124,Tuesday,Deptford Bridge,2603,2336
+20261124,Tuesday,Devons Road,2631,2383
+20261124,Tuesday,Dollis Hill,5586,4994
+20261124,Tuesday,Ealing Broadway,25836,26936
+20261124,Tuesday,Ealing Common,2732,2719
+20261124,Tuesday,Earls Court,26515,26315
+20261124,Tuesday,East Acton,5495,5597
+20261124,Tuesday,East Finchley,9575,9425
+20261124,Tuesday,East Ham,18212,17873
+20261124,Tuesday,East India,5231,4937
+20261124,Tuesday,East Putney,9461,9270
+20261124,Tuesday,Eastcote,3928,3940
+20261124,Tuesday,Edgware,7400,7173
+20261124,Tuesday,Edgware Road B,5765,6277
+20261124,Tuesday,Edgware Road C&H,11023,10727
+20261124,Tuesday,Edmonton Green,6208,6079
+20261124,Tuesday,Elephant & Castle,19836,20212
+20261124,Tuesday,Elm Park,5235,5134
+20261124,Tuesday,Elverson Road,1221,1019
+20261124,Tuesday,Embankment,28358,28180
+20261124,Tuesday,Emerson Park,540,314
+20261124,Tuesday,Enfield Town,4418,4237
+20261124,Tuesday,Epping,4890,4722
+20261124,Tuesday,Euston,56547,57816
+20261124,Tuesday,Euston NR,18924,19274
+20261124,Tuesday,Euston Square,24494,25794
+20261124,Tuesday,Fairlop,1588,1472
+20261124,Tuesday,Farringdon,87110,81848
+20261124,Tuesday,Finchley Central,7861,7877
+20261124,Tuesday,Finchley Road,12100,11770
+20261124,Tuesday,Finchley Road & Frognal,3089,3127
+20261124,Tuesday,Finsbury Park,36369,34692
+20261124,Tuesday,Forest Gate,10211,10159
+20261124,Tuesday,Forest Hill,6894,6629
+20261124,Tuesday,Fulham Broadway,10940,11660
+20261124,Tuesday,Gallions Reach,2232,1999
+20261124,Tuesday,Gants Hill,8086,7510
+20261124,Tuesday,Gidea Park,5724,5461
+20261124,Tuesday,Gloucester Road,19676,18865
+20261124,Tuesday,Golders Green,9727,10023
+20261124,Tuesday,Goldhawk Road,3273,3155
+20261124,Tuesday,Goodge Street,9345,9905
+20261124,Tuesday,Goodmayes,7405,7232
+20261124,Tuesday,Gospel Oak,3937,3862
+20261124,Tuesday,Grange Hill,784,751
+20261124,Tuesday,Great Portland Street,12059,12272
+20261124,Tuesday,Green Park,51352,56217
+20261124,Tuesday,Greenford,5237,5117
+20261124,Tuesday,Greenwich,5978,5653
+20261124,Tuesday,Gunnersbury,7412,7279
+20261124,Tuesday,Hackney Central,8167,8219
+20261124,Tuesday,Hackney Downs,4005,3912
+20261124,Tuesday,Hackney Wick,5563,5610
+20261124,Tuesday,Haggerston,5143,5135
+20261124,Tuesday,Hainault,4947,4709
+20261124,Tuesday,Hammersmith C&H,17361,16781
+20261124,Tuesday,Hammersmith D&P,35100,34224
+20261124,Tuesday,Hampstead,5878,6786
+20261124,Tuesday,Hampstead Heath,5220,5299
+20261124,Tuesday,Hanger Lane,4057,3921
+20261124,Tuesday,Hanwell,3631,3217
+20261124,Tuesday,Harlesden,4628,4405
+20261124,Tuesday,Harold Wood,6999,6592
+20261124,Tuesday,Harringay Green Lanes,1918,1987
+20261124,Tuesday,Harrow & Wealdstone,8023,7398
+20261124,Tuesday,Harrow-on-the-Hill,13539,14373
+20261124,Tuesday,Hatch End,1269,1286
+20261124,Tuesday,Hatton Cross,4530,4966
+20261124,Tuesday,Hayes & Harlington,13907,13768
+20261124,Tuesday,Headstone Lane,1006,968
+20261124,Tuesday,Heathrow T2&3 TfL Rail/HEx,9565,9616
+20261124,Tuesday,Heathrow T4 TfL Rail/HEx,3108,2822
+20261124,Tuesday,Heathrow T5 TfL Rail/HEx,5779,5876
+20261124,Tuesday,Heathrow Terminal 4,2400,2161
+20261124,Tuesday,Heathrow Terminal 5,6276,4715
+20261124,Tuesday,Heathrow Terminals 2&3,8646,6502
+20261124,Tuesday,Hendon Central,9085,8565
+20261124,Tuesday,Heron Quays,6270,6180
+20261124,Tuesday,High Barnet,6106,6037
+20261124,Tuesday,High Street Kensington,15588,15259
+20261124,Tuesday,Highams Park,5354,5165
+20261124,Tuesday,Highbury & Islington,32462,34405
+20261124,Tuesday,Highgate,7506,7728
+20261124,Tuesday,Hillingdon,2433,2269
+20261124,Tuesday,Holborn,34764,37707
+20261124,Tuesday,Holland Park,5027,4870
+20261124,Tuesday,Holloway Road,8192,12494
+20261124,Tuesday,Homerton,7319,7092
+20261124,Tuesday,Honor Oak Park,3983,3961
+20261124,Tuesday,Hornchurch,3238,3298
+20261124,Tuesday,Hounslow Central,4932,4952
+20261124,Tuesday,Hounslow East,4714,5107
+20261124,Tuesday,Hounslow West,4117,4139
+20261124,Tuesday,Hoxton,6219,6376
+20261124,Tuesday,Hyde Park Corner,8867,8847
+20261124,Tuesday,Ickenham,1491,1581
+20261124,Tuesday,Ilford,17353,18222
+20261124,Tuesday,Imperial Wharf,4253,4207
+20261124,Tuesday,Island Gardens,2475,2109
+20261124,Tuesday,Iver,371,362
+20261124,Tuesday,Kennington,7305,7296
+20261124,Tuesday,Kensal Green,3329,3328
+20261124,Tuesday,Kensal Rise,3969,3894
+20261124,Tuesday,Kensington Olympia,3584,3923
+20261124,Tuesday,Kentish Town,10097,10152
+20261124,Tuesday,Kentish Town West,2675,2602
+20261124,Tuesday,Kenton,2848,2803
+20261124,Tuesday,Kew Gardens,5953,5760
+20261124,Tuesday,Kilburn,8581,8520
+20261124,Tuesday,Kilburn High Road,1263,1257
+20261124,Tuesday,Kilburn Park,4116,4019
+20261124,Tuesday,King George V,1810,1631
+20261124,Tuesday,Kings Cross St Pancras,125980,123101
+20261124,Tuesday,Kingsbury,5692,5744
+20261124,Tuesday,Knightsbridge,19573,19658
+20261124,Tuesday,Ladbroke Grove,9160,8770
+20261124,Tuesday,Lambeth North,4350,4162
+20261124,Tuesday,Lancaster Gate,4383,4519
+20261124,Tuesday,Langdon Park,3083,2775
+20261124,Tuesday,Langley Berks,1004,975
+20261124,Tuesday,Latimer Road,3726,3664
+20261124,Tuesday,Leicester Square,41375,36234
+20261124,Tuesday,Lewisham DLR,7554,6405
+20261124,Tuesday,Leyton,13052,12869
+20261124,Tuesday,Leyton Midland Road,2294,2249
+20261124,Tuesday,Leytonstone,11186,11322
+20261124,Tuesday,Leytonstone High Road,1594,1544
+20261124,Tuesday,Limehouse DLR,8287,7948
+20261124,Tuesday,Liverpool St NR,43511,41052
+20261124,Tuesday,Liverpool Street,111129,112099
+20261124,Tuesday,London Bridge,98136,92547
+20261124,Tuesday,London City Airport,4018,3445
+20261124,Tuesday,London Fields,2748,2902
+20261124,Tuesday,Loughton,4607,4763
+20261124,Tuesday,Maida Vale,4777,4738
+20261124,Tuesday,Maidenhead,3076,2948
+20261124,Tuesday,Manor House,9148,9415
+20261124,Tuesday,Manor Park,7157,6974
+20261124,Tuesday,Mansion House,8722,9691
+20261124,Tuesday,Marble Arch,17620,17359
+20261124,Tuesday,Maryland,7414,7102
+20261124,Tuesday,Marylebone,14535,15436
+20261124,Tuesday,Mile End,18381,18145
+20261124,Tuesday,Mill Hill East,2485,2433
+20261124,Tuesday,Monument,17697,15043
+20261124,Tuesday,Moor Park,1607,1559
+20261124,Tuesday,Moorgate,58773,61619
+20261124,Tuesday,Morden,15109,13977
+20261124,Tuesday,Mornington Crescent,4939,4419
+20261124,Tuesday,Mudchute,2161,1808
+20261124,Tuesday,Neasden,4454,4110
+20261124,Tuesday,New Cross,4608,4546
+20261124,Tuesday,New Cross Gate,6512,6812
+20261124,Tuesday,Newbury Park,5366,4927
+20261124,Tuesday,Nine Elms,7254,6953
+20261124,Tuesday,North Acton,9487,9552
+20261124,Tuesday,North Ealing,840,793
+20261124,Tuesday,North Greenwich,36850,39351
+20261124,Tuesday,North Harrow,2721,2623
+20261124,Tuesday,North Wembley,2541,2389
+20261124,Tuesday,Northfields,3967,3841
+20261124,Tuesday,Northolt,6621,6260
+20261124,Tuesday,Northwick Park,5451,5327
+20261124,Tuesday,Northwood,3866,3835
+20261124,Tuesday,Northwood Hills,2519,2411
+20261124,Tuesday,Norwood Junction,6844,6491
+20261124,Tuesday,Notting Hill Gate,18050,19388
+20261124,Tuesday,Oakwood,3914,4093
+20261124,Tuesday,Old Street,27699,26781
+20261124,Tuesday,Osterley,2634,2548
+20261124,Tuesday,Oval,7874,7925
+20261124,Tuesday,Oxford Circus,85920,97003
+20261124,Tuesday,Paddington,49154,49019
+20261124,Tuesday,Paddington EL,43722,41712
+20261124,Tuesday,Park Royal,2127,2353
+20261124,Tuesday,Parsons Green,9585,9732
+20261124,Tuesday,Peckham Rye,9161,9342
+20261124,Tuesday,Penge West,842,597
+20261124,Tuesday,Perivale,2834,2718
+20261124,Tuesday,Piccadilly Circus,41263,38486
+20261124,Tuesday,Pimlico,13674,14018
+20261124,Tuesday,Pinner,4082,4105
+20261124,Tuesday,Plaistow,8263,7640
+20261124,Tuesday,Pontoon Dock DLR,3210,3197
+20261124,Tuesday,Poplar,1525,1513
+20261124,Tuesday,Preston Road,4131,4145
+20261124,Tuesday,Prince Regent,1295,1204
+20261124,Tuesday,Pudding Mill Lane,1986,1836
+20261124,Tuesday,Putney Bridge,7300,8405
+20261124,Tuesday,Queens Park,8109,7894
+20261124,Tuesday,Queens Rd Peckham,4801,4727
+20261124,Tuesday,Queensbury,5046,5116
+20261124,Tuesday,Queensway,8269,9299
+20261124,Tuesday,Ravenscourt Park,4342,4293
+20261124,Tuesday,Rayners Lane,5252,5159
+20261124,Tuesday,Reading,1875,2006
+20261124,Tuesday,Rectory Road,2336,2067
+20261124,Tuesday,Redbridge,3425,3094
+20261124,Tuesday,Regents Park,3596,4109
+20261124,Tuesday,Richmond,18582,18470
+20261124,Tuesday,Rickmansworth,3490,3419
+20261124,Tuesday,Roding Valley,366,304
+20261124,Tuesday,Romford,16878,17856
+20261124,Tuesday,Rotherhithe,2436,2326
+20261124,Tuesday,Royal Albert,1455,1321
+20261124,Tuesday,Royal Oak,4012,4253
+20261124,Tuesday,Royal Victoria,2032,1712
+20261124,Tuesday,Ruislip,2387,2400
+20261124,Tuesday,Ruislip Gardens,1456,1298
+20261124,Tuesday,Ruislip Manor,2588,2662
+20261124,Tuesday,Russell Square,14242,14476
+20261124,Tuesday,Seven Kings,6722,6220
+20261124,Tuesday,Seven Sisters,18283,18677
+20261124,Tuesday,Shadwell DLR,6793,6591
+20261124,Tuesday,Shadwell LO,5888,5944
+20261124,Tuesday,Shenfield,4420,4577
+20261124,Tuesday,Shepherds Bush,20343,19475
+20261124,Tuesday,Shepherds Bush LO,10465,10932
+20261124,Tuesday,Shepherds Bush Market,5559,5486
+20261124,Tuesday,Shoreditch High Street,10303,10698
+20261124,Tuesday,Silver Street,4055,3813
+20261124,Tuesday,Sloane Square,26484,26828
+20261124,Tuesday,Slough,3486,3503
+20261124,Tuesday,Snaresbrook,3165,3183
+20261124,Tuesday,South Acton,1245,1172
+20261124,Tuesday,South Ealing,3604,3595
+20261124,Tuesday,South Hampstead,991,843
+20261124,Tuesday,South Harrow,2589,2761
+20261124,Tuesday,South Kensington,41872,43447
+20261124,Tuesday,South Kenton,1065,1026
+20261124,Tuesday,South Quay,5729,5497
+20261124,Tuesday,South Ruislip,2450,2359
+20261124,Tuesday,South Tottenham,1946,2096
+20261124,Tuesday,South Wimbledon,6765,6329
+20261124,Tuesday,South Woodford,6875,6979
+20261124,Tuesday,Southall,12109,11825
+20261124,Tuesday,Southbury,1929,2103
+20261124,Tuesday,Southfields,8748,8345
+20261124,Tuesday,Southgate,6229,6885
+20261124,Tuesday,Southwark,15167,16015
+20261124,Tuesday,St James Street,2803,2832
+20261124,Tuesday,St James's Park,18856,18788
+20261124,Tuesday,St Johns Wood,11186,11497
+20261124,Tuesday,St Pauls,16676,17073
+20261124,Tuesday,Stamford Brook,3865,3805
+20261124,Tuesday,Stamford Hill,1215,1076
+20261124,Tuesday,Stanmore,5378,5298
+20261124,Tuesday,Star Lane DLR,1606,1490
+20261124,Tuesday,Stepney Green,8986,9029
+20261124,Tuesday,Stockwell,13248,11172
+20261124,Tuesday,Stoke Newington,2475,2233
+20261124,Tuesday,Stonebridge Park,4398,4282
+20261124,Tuesday,Stratford,84989,85905
+20261124,Tuesday,Stratford High Street,909,1014
+20261124,Tuesday,Stratford International,3725,3099
+20261124,Tuesday,Sudbury Hill,2375,2476
+20261124,Tuesday,Sudbury Town,2333,2134
+20261124,Tuesday,Surrey Quays,6823,6551
+20261124,Tuesday,Swiss Cottage,9394,9396
+20261124,Tuesday,Sydenham SR,5466,5727
+20261124,Tuesday,Taplow,413,371
+20261124,Tuesday,Temple,16826,17187
+20261124,Tuesday,Theobalds Grove,1340,1269
+20261124,Tuesday,Theydon Bois,1271,1237
+20261124,Tuesday,Tooting Bec,10873,10482
+20261124,Tuesday,Tooting Broadway,20182,19917
+20261124,Tuesday,Tottenham Court Road,102912,101371
+20261124,Tuesday,Tottenham Hale,24466,22901
+20261124,Tuesday,Totteridge & Whetstone,3791,3628
+20261124,Tuesday,Tower Gateway,3193,3035
+20261124,Tuesday,Tower Hill,25543,26859
+20261124,Tuesday,Tufnell Park,5440,5334
+20261124,Tuesday,Turkey Street,1909,1824
+20261124,Tuesday,Turnham Green,7827,7993
+20261124,Tuesday,Turnpike Lane,10639,11647
+20261124,Tuesday,Twyford,974,717
+20261124,Tuesday,Upminster,7432,7686
+20261124,Tuesday,Upminster Bridge,1861,1782
+20261124,Tuesday,Upney,3935,3547
+20261124,Tuesday,Upper Holloway,2183,2080
+20261124,Tuesday,Upton Park,15229,14736
+20261124,Tuesday,Uxbridge,9562,9287
+20261124,Tuesday,Vauxhall,40889,38560
+20261124,Tuesday,Victoria,96185,100662
+20261124,Tuesday,W Silvertown,3229,3000
+20261124,Tuesday,Walthamstow Central,22595,22717
+20261124,Tuesday,Walthamstow Queens Road,1440,1482
+20261124,Tuesday,Wandsworth Road,1158,1050
+20261124,Tuesday,Wanstead,3226,3249
+20261124,Tuesday,Wanstead Park,2084,2055
+20261124,Tuesday,Wapping,3183,3217
+20261124,Tuesday,Warren Street,27360,28800
+20261124,Tuesday,Warwick Avenue,4914,4809
+20261124,Tuesday,Waterloo,110945,112323
+20261124,Tuesday,Watford High Street,2135,2055
+20261124,Tuesday,Watford Junction,8437,8398
+20261124,Tuesday,Watford Met,3284,3300
+20261124,Tuesday,Wembley Central,7509,7922
+20261124,Tuesday,Wembley Park,24814,24554
+20261124,Tuesday,West Acton,1626,1552
+20261124,Tuesday,West Brompton,6652,7073
+20261124,Tuesday,West Croydon,6362,5751
+20261124,Tuesday,West Drayton,6287,6108
+20261124,Tuesday,West Ealing,4966,4464
+20261124,Tuesday,West Finchley,2494,2287
+20261124,Tuesday,West Ham,8889,8396
+20261124,Tuesday,West Hampstead,13333,12855
+20261124,Tuesday,West Hampstead LO,7423,7330
+20261124,Tuesday,West Harrow,1699,1606
+20261124,Tuesday,West India Quay,1110,1190
+20261124,Tuesday,West Kensington,6540,6442
+20261124,Tuesday,West Ruislip,2058,1982
+20261124,Tuesday,Westbourne Park,6913,6445
+20261124,Tuesday,Westferry,4608,3887
+20261124,Tuesday,Westminster,29605,32557
+20261124,Tuesday,White City,13919,13507
+20261124,Tuesday,White Hart Lane,3600,3343
+20261124,Tuesday,Whitechapel,30186,29957
+20261124,Tuesday,Willesden Green,8988,8982
+20261124,Tuesday,Willesden Junction,7288,7172
+20261124,Tuesday,Wimbledon,27170,26376
+20261124,Tuesday,Wimbledon Park,3084,3091
+20261124,Tuesday,Wood Green,14878,13669
+20261124,Tuesday,Wood Lane,8801,9519
+20261124,Tuesday,Wood Street,3745,3720
+20261124,Tuesday,Woodford,7918,7762
+20261124,Tuesday,Woodgrange Park,1391,1185
+20261124,Tuesday,Woodside Park,4669,3953
+20261124,Tuesday,Woolwich Arsenal DLR,6563,6912
+20261124,Tuesday,Woolwich Arsenal NR,2158,1940
+20261124,Tuesday,Woolwich Elizabeth Line,22636,22705
+20261125,Wednesday,Abbey Road DLR,1015,992
+20261125,Wednesday,Abbey Wood,21206,19717
+20261125,Wednesday,Acton Central,2200,2112
+20261125,Wednesday,Acton Main Line,5194,4996
+20261125,Wednesday,Acton Town,7562,7588
+20261125,Wednesday,Aldgate,12604,14923
+20261125,Wednesday,Aldgate East,20676,19873
+20261125,Wednesday,All Saints,1550,1484
+20261125,Wednesday,Alperton,3339,3759
+20261125,Wednesday,Amersham,3916,3893
+20261125,Wednesday,Anerley,1500,1277
+20261125,Wednesday,Angel,19179,20112
+20261125,Wednesday,Archway,12017,11422
+20261125,Wednesday,Arnos Grove,5162,4872
+20261125,Wednesday,Arsenal,3752,3497
+20261125,Wednesday,Baker Street,37793,37562
+20261125,Wednesday,Balham,16389,16660
+20261125,Wednesday,Bank,73742,77865
+20261125,Wednesday,Barbican,10747,10766
+20261125,Wednesday,Barking,24926,24779
+20261125,Wednesday,Barking Riverside,2055,1772
+20261125,Wednesday,Barkingside,2104,2230
+20261125,Wednesday,Barons Court,7650,7190
+20261125,Wednesday,Battersea Power Station,16243,14836
+20261125,Wednesday,Bayswater,7001,5898
+20261125,Wednesday,Beckton,1959,1849
+20261125,Wednesday,Beckton Park,759,653
+20261125,Wednesday,Becontree,5317,5161
+20261125,Wednesday,Belsize Park,8953,8894
+20261125,Wednesday,Bermondsey,11553,11562
+20261125,Wednesday,Bethnal Green,15848,15118
+20261125,Wednesday,Bethnal Green NR,2515,3003
+20261125,Wednesday,Blackfriars,21964,20811
+20261125,Wednesday,Blackhorse Road,15366,14548
+20261125,Wednesday,Blackwall,1787,1627
+20261125,Wednesday,Bond Street,83541,84867
+20261125,Wednesday,Borough,7072,7155
+20261125,Wednesday,Boston Manor,2095,2116
+20261125,Wednesday,Bounds Green,6892,6819
+20261125,Wednesday,Bow Church,2496,2285
+20261125,Wednesday,Bow Road,6998,6701
+20261125,Wednesday,Brent Cross,3236,3081
+20261125,Wednesday,Brentwood,5628,5735
+20261125,Wednesday,Brixton,30408,29915
+20261125,Wednesday,Brockley,5446,5513
+20261125,Wednesday,Bromley-by-Bow,6412,6237
+20261125,Wednesday,Brondesbury,3801,3509
+20261125,Wednesday,Brondesbury Park,1737,1788
+20261125,Wednesday,Bruce Grove,2504,2157
+20261125,Wednesday,Buckhurst Hill,3320,3227
+20261125,Wednesday,Burnham Bucks,1407,1392
+20261125,Wednesday,Burnt Oak,4782,4620
+20261125,Wednesday,Bush Hill Park,2453,2112
+20261125,Wednesday,Bushey,2534,2198
+20261125,Wednesday,Caledonian Road,7018,6609
+20261125,Wednesday,Caledonian Road & Barnsbury,2493,2626
+20261125,Wednesday,Cambridge Heath,1516,1623
+20261125,Wednesday,Camden Road,6064,6592
+20261125,Wednesday,Camden Town,23697,24539
+20261125,Wednesday,Canada Water,13888,13487
+20261125,Wednesday,Canary Wharf,62411,64725
+20261125,Wednesday,Canary Wharf DLR,12151,12470
+20261125,Wednesday,Canary Wharf Elizabeth Line,35533,35138
+20261125,Wednesday,Canning Town,18059,18132
+20261125,Wednesday,Cannon Street,10356,9065
+20261125,Wednesday,Canonbury,4671,4517
+20261125,Wednesday,Canons Park,3866,3791
+20261125,Wednesday,Carpenders Park,2122,2221
+20261125,Wednesday,Chadwell Heath,8354,7656
+20261125,Wednesday,Chalfont & Latimer,2180,2155
+20261125,Wednesday,Chalk Farm,7960,6962
+20261125,Wednesday,Chancery Lane,17166,18312
+20261125,Wednesday,Charing Cross,27712,26525
+20261125,Wednesday,Chesham,1886,1728
+20261125,Wednesday,Cheshunt,3501,3543
+20261125,Wednesday,Chigwell,772,660
+20261125,Wednesday,Chingford,3955,3949
+20261125,Wednesday,Chiswick Park,3601,3814
+20261125,Wednesday,Chorleywood,1675,1484
+20261125,Wednesday,Clapham Common,11313,13875
+20261125,Wednesday,Clapham High Street,2171,2146
+20261125,Wednesday,Clapham Junction,31635,30353
+20261125,Wednesday,Clapham North,6821,8074
+20261125,Wednesday,Clapham South,10576,11005
+20261125,Wednesday,Clapton,3439,3204
+20261125,Wednesday,Cockfosters,2238,2300
+20261125,Wednesday,Colindale,11142,10775
+20261125,Wednesday,Colliers Wood,8883,9090
+20261125,Wednesday,Covent Garden,19337,22675
+20261125,Wednesday,Crossharbour,3435,3065
+20261125,Wednesday,Crouch Hill,1232,1233
+20261125,Wednesday,Croxley,1686,1757
+20261125,Wednesday,Crystal Palace,4258,4248
+20261125,Wednesday,Custom House DLR,5823,4264
+20261125,Wednesday,Custom House Elizabeth Line,18015,18284
+20261125,Wednesday,Cutty Sark,7435,6930
+20261125,Wednesday,Cyprus,2106,1926
+20261125,Wednesday,Dagenham East,4633,4291
+20261125,Wednesday,Dagenham Heathway,8555,8379
+20261125,Wednesday,Dalston Junction,7936,8415
+20261125,Wednesday,Dalston Kingsland,7707,7423
+20261125,Wednesday,Debden,3476,3406
+20261125,Wednesday,Denmark Hill,10330,10359
+20261125,Wednesday,Deptford Bridge,2610,2318
+20261125,Wednesday,Devons Road,2719,2428
+20261125,Wednesday,Dollis Hill,5463,4907
+20261125,Wednesday,Ealing Broadway,26285,27334
+20261125,Wednesday,Ealing Common,2725,2669
+20261125,Wednesday,Earls Court,28954,28903
+20261125,Wednesday,East Acton,5534,5623
+20261125,Wednesday,East Finchley,9763,9330
+20261125,Wednesday,East Ham,17655,17503
+20261125,Wednesday,East India,4962,4621
+20261125,Wednesday,East Putney,10006,9936
+20261125,Wednesday,Eastcote,3967,3748
+20261125,Wednesday,Edgware,7212,7040
+20261125,Wednesday,Edgware Road B,6067,6515
+20261125,Wednesday,Edgware Road C&H,10734,10730
+20261125,Wednesday,Edmonton Green,6403,6105
+20261125,Wednesday,Elephant & Castle,20341,19785
+20261125,Wednesday,Elm Park,5291,5132
+20261125,Wednesday,Elverson Road,1254,1013
+20261125,Wednesday,Embankment,30724,30626
+20261125,Wednesday,Emerson Park,554,343
+20261125,Wednesday,Enfield Town,4495,4163
+20261125,Wednesday,Epping,4980,4782
+20261125,Wednesday,Euston,59342,61353
+20261125,Wednesday,Euston NR,18482,19729
+20261125,Wednesday,Euston Square,22954,23949
+20261125,Wednesday,Fairlop,1646,1464
+20261125,Wednesday,Farringdon,88354,84649
+20261125,Wednesday,Finchley Central,7835,7863
+20261125,Wednesday,Finchley Road,12190,11563
+20261125,Wednesday,Finchley Road & Frognal,2906,3048
+20261125,Wednesday,Finsbury Park,32200,30400
+20261125,Wednesday,Forest Gate,10480,9840
+20261125,Wednesday,Forest Hill,6978,6525
+20261125,Wednesday,Fulham Broadway,22619,27665
+20261125,Wednesday,Gallions Reach,2267,1991
+20261125,Wednesday,Gants Hill,8296,8034
+20261125,Wednesday,Gidea Park,5635,5354
+20261125,Wednesday,Gloucester Road,19818,19453
+20261125,Wednesday,Golders Green,9936,10159
+20261125,Wednesday,Goldhawk Road,3160,3141
+20261125,Wednesday,Goodge Street,9312,9864
+20261125,Wednesday,Goodmayes,7285,7089
+20261125,Wednesday,Gospel Oak,3872,3789
+20261125,Wednesday,Grange Hill,750,714
+20261125,Wednesday,Great Portland Street,10851,10832
+20261125,Wednesday,Green Park,53721,61268
+20261125,Wednesday,Greenford,5303,5228
+20261125,Wednesday,Greenwich,6136,5250
+20261125,Wednesday,Gunnersbury,6551,6587
+20261125,Wednesday,Hackney Central,8677,8668
+20261125,Wednesday,Hackney Downs,4072,4028
+20261125,Wednesday,Hackney Wick,6014,5943
+20261125,Wednesday,Haggerston,5337,5325
+20261125,Wednesday,Hainault,4995,4913
+20261125,Wednesday,Hammersmith C&H,16305,15949
+20261125,Wednesday,Hammersmith D&P,35921,34713
+20261125,Wednesday,Hampstead,5939,6863
+20261125,Wednesday,Hampstead Heath,5077,5081
+20261125,Wednesday,Hanger Lane,4201,3961
+20261125,Wednesday,Hanwell,3662,3104
+20261125,Wednesday,Harlesden,4536,4405
+20261125,Wednesday,Harold Wood,6793,6273
+20261125,Wednesday,Harringay Green Lanes,1920,1971
+20261125,Wednesday,Harrow & Wealdstone,7843,7259
+20261125,Wednesday,Harrow-on-the-Hill,13521,14392
+20261125,Wednesday,Hatch End,1232,1227
+20261125,Wednesday,Hatton Cross,4733,4896
+20261125,Wednesday,Hayes & Harlington,13828,13665
+20261125,Wednesday,Headstone Lane,1047,914
+20261125,Wednesday,Heathrow T2&3 TfL Rail/HEx,10115,9919
+20261125,Wednesday,Heathrow T4 TfL Rail/HEx,3143,2972
+20261125,Wednesday,Heathrow T5 TfL Rail/HEx,5856,6196
+20261125,Wednesday,Heathrow Terminal 4,2308,2198
+20261125,Wednesday,Heathrow Terminal 5,6289,4870
+20261125,Wednesday,Heathrow Terminals 2&3,8655,6728
+20261125,Wednesday,Hendon Central,8801,8121
+20261125,Wednesday,Heron Quays,6352,6147
+20261125,Wednesday,High Barnet,6067,5949
+20261125,Wednesday,High Street Kensington,16567,16251
+20261125,Wednesday,Highams Park,5259,5059
+20261125,Wednesday,Highbury & Islington,24195,24941
+20261125,Wednesday,Highgate,7792,7821
+20261125,Wednesday,Hillingdon,2338,2261
+20261125,Wednesday,Holborn,35670,38391
+20261125,Wednesday,Holland Park,5342,5065
+20261125,Wednesday,Holloway Road,7643,7684
+20261125,Wednesday,Homerton,7459,7032
+20261125,Wednesday,Honor Oak Park,4037,4028
+20261125,Wednesday,Hornchurch,3164,3262
+20261125,Wednesday,Hounslow Central,4969,4990
+20261125,Wednesday,Hounslow East,4935,5419
+20261125,Wednesday,Hounslow West,4154,4111
+20261125,Wednesday,Hoxton,6618,6833
+20261125,Wednesday,Hyde Park Corner,8648,8848
+20261125,Wednesday,Ickenham,1457,1482
+20261125,Wednesday,Ilford,17666,17939
+20261125,Wednesday,Imperial Wharf,4722,4542
+20261125,Wednesday,Island Gardens,2614,2157
+20261125,Wednesday,Iver,357,338
+20261125,Wednesday,Kennington,6890,7396
+20261125,Wednesday,Kensal Green,3425,3347
+20261125,Wednesday,Kensal Rise,3973,3852
+20261125,Wednesday,Kensington Olympia,3880,4176
+20261125,Wednesday,Kentish Town,11638,11600
+20261125,Wednesday,Kentish Town West,2961,3017
+20261125,Wednesday,Kenton,2848,2797
+20261125,Wednesday,Kew Gardens,5798,5827
+20261125,Wednesday,Kilburn,8862,8733
+20261125,Wednesday,Kilburn High Road,1387,1340
+20261125,Wednesday,Kilburn Park,4397,4264
+20261125,Wednesday,King George V,1771,1597
+20261125,Wednesday,Kings Cross St Pancras,124743,123572
+20261125,Wednesday,Kingsbury,5668,5682
+20261125,Wednesday,Knightsbridge,23327,21843
+20261125,Wednesday,Ladbroke Grove,8349,8150
+20261125,Wednesday,Lambeth North,4455,4492
+20261125,Wednesday,Lancaster Gate,4547,4501
+20261125,Wednesday,Langdon Park,3042,2692
+20261125,Wednesday,Langley Berks,1054,1013
+20261125,Wednesday,Latimer Road,3667,3586
+20261125,Wednesday,Leicester Square,44363,38558
+20261125,Wednesday,Lewisham DLR,7293,6295
+20261125,Wednesday,Leyton,13352,13212
+20261125,Wednesday,Leyton Midland Road,2278,2282
+20261125,Wednesday,Leytonstone,11714,11880
+20261125,Wednesday,Leytonstone High Road,1687,1592
+20261125,Wednesday,Limehouse DLR,8324,7860
+20261125,Wednesday,Liverpool St NR,44131,40438
+20261125,Wednesday,Liverpool Street,115759,116270
+20261125,Wednesday,London Bridge,98460,94670
+20261125,Wednesday,London City Airport,4266,3897
+20261125,Wednesday,London Fields,2855,2999
+20261125,Wednesday,Loughton,4584,4741
+20261125,Wednesday,Maida Vale,4786,4766
+20261125,Wednesday,Maidenhead,3100,3019
+20261125,Wednesday,Manor House,9163,9613
+20261125,Wednesday,Manor Park,7238,6620
+20261125,Wednesday,Mansion House,9007,9713
+20261125,Wednesday,Marble Arch,19870,19747
+20261125,Wednesday,Maryland,7398,6736
+20261125,Wednesday,Marylebone,14606,16315
+20261125,Wednesday,Mile End,17725,17430
+20261125,Wednesday,Mill Hill East,2326,2333
+20261125,Wednesday,Monument,17895,14635
+20261125,Wednesday,Moor Park,1683,1608
+20261125,Wednesday,Moorgate,57702,62634
+20261125,Wednesday,Morden,14228,13797
+20261125,Wednesday,Mornington Crescent,5028,4688
+20261125,Wednesday,Mudchute,2175,1786
+20261125,Wednesday,Neasden,4333,4016
+20261125,Wednesday,New Cross,4617,4375
+20261125,Wednesday,New Cross Gate,6105,6398
+20261125,Wednesday,Newbury Park,5462,5238
+20261125,Wednesday,Nine Elms,7144,6808
+20261125,Wednesday,North Acton,9695,9603
+20261125,Wednesday,North Ealing,864,858
+20261125,Wednesday,North Greenwich,37330,40634
+20261125,Wednesday,North Harrow,2710,2652
+20261125,Wednesday,North Wembley,2526,2325
+20261125,Wednesday,Northfields,4042,3968
+20261125,Wednesday,Northolt,6720,6349
+20261125,Wednesday,Northwick Park,5247,5266
+20261125,Wednesday,Northwood,3897,3955
+20261125,Wednesday,Northwood Hills,2562,2518
+20261125,Wednesday,Norwood Junction,7177,6710
+20261125,Wednesday,Notting Hill Gate,19547,20841
+20261125,Wednesday,Oakwood,3751,3952
+20261125,Wednesday,Old Street,28355,27915
+20261125,Wednesday,Osterley,2603,2545
+20261125,Wednesday,Oval,8311,8244
+20261125,Wednesday,Oxford Circus,91287,103421
+20261125,Wednesday,Paddington,51342,51479
+20261125,Wednesday,Paddington EL,45970,44461
+20261125,Wednesday,Park Royal,1996,2221
+20261125,Wednesday,Parsons Green,10697,10218
+20261125,Wednesday,Peckham Rye,9604,9750
+20261125,Wednesday,Penge West,888,849
+20261125,Wednesday,Perivale,2755,2734
+20261125,Wednesday,Piccadilly Circus,44186,41082
+20261125,Wednesday,Pimlico,12988,13158
+20261125,Wednesday,Pinner,4220,4233
+20261125,Wednesday,Plaistow,8179,7819
+20261125,Wednesday,Pontoon Dock DLR,3465,3341
+20261125,Wednesday,Poplar,1511,1446
+20261125,Wednesday,Preston Road,4026,4030
+20261125,Wednesday,Prince Regent,1232,1050
+20261125,Wednesday,Pudding Mill Lane,3270,3173
+20261125,Wednesday,Putney Bridge,7709,8691
+20261125,Wednesday,Queens Park,8512,8148
+20261125,Wednesday,Queens Rd Peckham,4958,4901
+20261125,Wednesday,Queensbury,5189,5021
+20261125,Wednesday,Queensway,8723,10010
+20261125,Wednesday,Ravenscourt Park,4326,4267
+20261125,Wednesday,Rayners Lane,5465,5231
+20261125,Wednesday,Reading,2031,2072
+20261125,Wednesday,Rectory Road,2407,2177
+20261125,Wednesday,Redbridge,3373,3203
+20261125,Wednesday,Regents Park,3679,4301
+20261125,Wednesday,Richmond,18283,17130
+20261125,Wednesday,Rickmansworth,3600,3507
+20261125,Wednesday,Roding Valley,326,298
+20261125,Wednesday,Romford,17068,17947
+20261125,Wednesday,Rotherhithe,2407,2346
+20261125,Wednesday,Royal Albert,1316,1223
+20261125,Wednesday,Royal Oak,3600,3622
+20261125,Wednesday,Royal Victoria,2049,1712
+20261125,Wednesday,Ruislip,2417,2417
+20261125,Wednesday,Ruislip Gardens,1566,1417
+20261125,Wednesday,Ruislip Manor,2584,2605
+20261125,Wednesday,Russell Square,14120,14127
+20261125,Wednesday,Seven Kings,6561,5610
+20261125,Wednesday,Seven Sisters,18973,19376
+20261125,Wednesday,Shadwell DLR,6931,6676
+20261125,Wednesday,Shadwell LO,5696,5822
+20261125,Wednesday,Shenfield,4269,4603
+20261125,Wednesday,Shepherds Bush,22230,20831
+20261125,Wednesday,Shepherds Bush LO,11081,11955
+20261125,Wednesday,Shepherds Bush Market,5398,5272
+20261125,Wednesday,Shoreditch High Street,10709,11231
+20261125,Wednesday,Silver Street,4310,3766
+20261125,Wednesday,Sloane Square,27558,27805
+20261125,Wednesday,Slough,3459,3499
+20261125,Wednesday,Snaresbrook,3276,3263
+20261125,Wednesday,South Acton,1120,1059
+20261125,Wednesday,South Ealing,3620,3673
+20261125,Wednesday,South Hampstead,965,837
+20261125,Wednesday,South Harrow,2706,2879
+20261125,Wednesday,South Kensington,40490,41187
+20261125,Wednesday,South Kenton,1086,1077
+20261125,Wednesday,South Quay,5710,5462
+20261125,Wednesday,South Ruislip,2563,2500
+20261125,Wednesday,South Tottenham,2021,2164
+20261125,Wednesday,South Wimbledon,6749,6229
+20261125,Wednesday,South Woodford,6864,6992
+20261125,Wednesday,Southall,11600,11109
+20261125,Wednesday,Southbury,1932,2006
+20261125,Wednesday,Southfields,8859,8383
+20261125,Wednesday,Southgate,6031,6661
+20261125,Wednesday,Southwark,15758,17198
+20261125,Wednesday,St James Street,2883,2789
+20261125,Wednesday,St James's Park,20702,21495
+20261125,Wednesday,St Johns Wood,10775,11121
+20261125,Wednesday,St Pauls,17591,18180
+20261125,Wednesday,Stamford Brook,3892,3757
+20261125,Wednesday,Stamford Hill,1319,1205
+20261125,Wednesday,Stanmore,5478,5414
+20261125,Wednesday,Star Lane DLR,1585,1511
+20261125,Wednesday,Stepney Green,8607,8680
+20261125,Wednesday,Stockwell,13381,11011
+20261125,Wednesday,Stoke Newington,2644,2247
+20261125,Wednesday,Stonebridge Park,4453,4241
+20261125,Wednesday,Stratford,87393,88762
+20261125,Wednesday,Stratford High Street,935,965
+20261125,Wednesday,Stratford International,3925,3323
+20261125,Wednesday,Sudbury Hill,2370,2377
+20261125,Wednesday,Sudbury Town,2278,2155
+20261125,Wednesday,Surrey Quays,7013,6593
+20261125,Wednesday,Swiss Cottage,9828,9784
+20261125,Wednesday,Sydenham SR,5468,5628
+20261125,Wednesday,Taplow,433,382
+20261125,Wednesday,Temple,15733,16475
+20261125,Wednesday,Theobalds Grove,1275,1188
+20261125,Wednesday,Theydon Bois,1263,1250
+20261125,Wednesday,Tooting Bec,10967,10601
+20261125,Wednesday,Tooting Broadway,20098,20014
+20261125,Wednesday,Tottenham Court Road,111384,111216
+20261125,Wednesday,Tottenham Hale,23945,23153
+20261125,Wednesday,Totteridge & Whetstone,3908,3661
+20261125,Wednesday,Tower Gateway,3492,3276
+20261125,Wednesday,Tower Hill,25214,25812
+20261125,Wednesday,Tufnell Park,5756,5502
+20261125,Wednesday,Turkey Street,1911,1691
+20261125,Wednesday,Turnham Green,8119,8538
+20261125,Wednesday,Turnpike Lane,10580,11560
+20261125,Wednesday,Twyford,892,742
+20261125,Wednesday,Upminster,7295,7491
+20261125,Wednesday,Upminster Bridge,1690,1592
+20261125,Wednesday,Upney,3842,3416
+20261125,Wednesday,Upper Holloway,2088,2106
+20261125,Wednesday,Upton Park,15051,14173
+20261125,Wednesday,Uxbridge,9286,8997
+20261125,Wednesday,Vauxhall,40205,37406
+20261125,Wednesday,Victoria,99086,104445
+20261125,Wednesday,W Silvertown,3318,3135
+20261125,Wednesday,Walthamstow Central,22358,22172
+20261125,Wednesday,Walthamstow Queens Road,1417,1473
+20261125,Wednesday,Wandsworth Road,1107,975
+20261125,Wednesday,Wanstead,3302,3423
+20261125,Wednesday,Wanstead Park,2089,2100
+20261125,Wednesday,Wapping,3204,3166
+20261125,Wednesday,Warren Street,26841,28564
+20261125,Wednesday,Warwick Avenue,5210,5195
+20261125,Wednesday,Waterloo,114818,117370
+20261125,Wednesday,Watford High Street,2494,2399
+20261125,Wednesday,Watford Junction,8831,8533
+20261125,Wednesday,Watford Met,3256,3151
+20261125,Wednesday,Wembley Central,7603,8233
+20261125,Wednesday,Wembley Park,24908,24547
+20261125,Wednesday,West Acton,1795,1686
+20261125,Wednesday,West Brompton,9143,8667
+20261125,Wednesday,West Croydon,6635,6231
+20261125,Wednesday,West Drayton,6214,5774
+20261125,Wednesday,West Ealing,4951,4394
+20261125,Wednesday,West Finchley,2508,2334
+20261125,Wednesday,West Ham,8738,8392
+20261125,Wednesday,West Hampstead,13220,12640
+20261125,Wednesday,West Hampstead LO,7255,7092
+20261125,Wednesday,West Harrow,1634,1512
+20261125,Wednesday,West India Quay,1175,1203
+20261125,Wednesday,West Kensington,7064,6720
+20261125,Wednesday,West Ruislip,2080,2065
+20261125,Wednesday,Westbourne Park,6727,6562
+20261125,Wednesday,Westferry,4402,3853
+20261125,Wednesday,Westminster,33161,35557
+20261125,Wednesday,White City,15230,14794
+20261125,Wednesday,White Hart Lane,3594,3247
+20261125,Wednesday,Whitechapel,30365,29823
+20261125,Wednesday,Willesden Green,9017,8991
+20261125,Wednesday,Willesden Junction,7340,7286
+20261125,Wednesday,Wimbledon,27658,27405
+20261125,Wednesday,Wimbledon Park,3202,3121
+20261125,Wednesday,Wood Green,14744,13817
+20261125,Wednesday,Wood Lane,8678,9325
+20261125,Wednesday,Wood Street,3858,3769
+20261125,Wednesday,Woodford,8041,7776
+20261125,Wednesday,Woodgrange Park,1385,1238
+20261125,Wednesday,Woodside Park,4686,4011
+20261125,Wednesday,Woolwich Arsenal DLR,6797,7341
+20261125,Wednesday,Woolwich Arsenal NR,2021,1776
+20261125,Wednesday,Woolwich Elizabeth Line,22582,22180
+20261126,Thursday,Abbey Road DLR,978,1036
+20261126,Thursday,Abbey Wood,19601,18197
+20261126,Thursday,Acton Central,2027,2052
+20261126,Thursday,Acton Main Line,7025,8682
+20261126,Thursday,Acton Town,4464,4063
+20261126,Thursday,Aldgate,3737,9343
+20261126,Thursday,Aldgate East,13742,12854
+20261126,Thursday,All Saints,1401,1255
+20261126,Thursday,Alperton,1759,1053
+20261126,Thursday,Amersham,2571,2702
+20261126,Thursday,Anerley,1332,989
+20261126,Thursday,Angel,10340,11974
+20261126,Thursday,Archway,8774,6769
+20261126,Thursday,Arnos Grove,2493,1619
+20261126,Thursday,Arsenal,1689,878
+20261126,Thursday,Baker Street,26258,28319
+20261126,Thursday,Balham,11916,8437
+20261126,Thursday,Bank,21907,55477
+20261126,Thursday,Barbican,4871,6251
+20261126,Thursday,Barking,22123,21097
+20261126,Thursday,Barking Riverside,1781,1500
+20261126,Thursday,Barkingside,1463,1173
+20261126,Thursday,Barons Court,4272,3486
+20261126,Thursday,Battersea Power Station,9716,8738
+20261126,Thursday,Bayswater,3989,3095
+20261126,Thursday,Beckton,1797,1701
+20261126,Thursday,Beckton Park,678,573
+20261126,Thursday,Becontree,4369,3532
+20261126,Thursday,Belsize Park,6690,6147
+20261126,Thursday,Bermondsey,8563,7900
+20261126,Thursday,Bethnal Green,9112,6036
+20261126,Thursday,Bethnal Green NR,2934,3190
+20261126,Thursday,Blackfriars,12800,13349
+20261126,Thursday,Blackhorse Road,12454,10540
+20261126,Thursday,Blackwall,1577,1238
+20261126,Thursday,Bond Street,91837,83752
+20261126,Thursday,Borough,4087,4462
+20261126,Thursday,Boston Manor,1003,690
+20261126,Thursday,Bounds Green,3294,1870
+20261126,Thursday,Bow Church,2636,2730
+20261126,Thursday,Bow Road,4948,3580
+20261126,Thursday,Brent Cross,2226,1862
+20261126,Thursday,Brentwood,5103,4800
+20261126,Thursday,Brixton,22963,19573
+20261126,Thursday,Brockley,5041,4359
+20261126,Thursday,Bromley-by-Bow,4943,3983
+20261126,Thursday,Brondesbury,3158,3093
+20261126,Thursday,Brondesbury Park,1690,1594
+20261126,Thursday,Bruce Grove,2488,2165
+20261126,Thursday,Buckhurst Hill,2031,1255
+20261126,Thursday,Burnham Bucks,1187,1165
+20261126,Thursday,Burnt Oak,3820,3135
+20261126,Thursday,Bush Hill Park,2087,1734
+20261126,Thursday,Bushey,2117,1804
+20261126,Thursday,Caledonian Road,2902,2172
+20261126,Thursday,Caledonian Road & Barnsbury,2160,2281
+20261126,Thursday,Cambridge Heath,1695,1859
+20261126,Thursday,Camden Road,5622,5801
+20261126,Thursday,Camden Town,14417,16810
+20261126,Thursday,Canada Water,11337,10510
+20261126,Thursday,Canary Wharf,35614,41128
+20261126,Thursday,Canary Wharf DLR,12902,11634
+20261126,Thursday,Canary Wharf Elizabeth Line,35809,36149
+20261126,Thursday,Canning Town,15938,15795
+20261126,Thursday,Cannon Street,7157,5856
+20261126,Thursday,Canonbury,3982,3716
+20261126,Thursday,Canons Park,2628,2415
+20261126,Thursday,Carpenders Park,1509,1723
+20261126,Thursday,Chadwell Heath,8025,8233
+20261126,Thursday,Chalfont & Latimer,1389,1246
+20261126,Thursday,Chalk Farm,4686,3553
+20261126,Thursday,Chancery Lane,1770,9728
+20261126,Thursday,Charing Cross,16844,18200
+20261126,Thursday,Chesham,1015,552
+20261126,Thursday,Cheshunt,2962,2941
+20261126,Thursday,Chigwell,403,233
+20261126,Thursday,Chingford,3987,5035
+20261126,Thursday,Chiswick Park,1894,1851
+20261126,Thursday,Chorleywood,987,864
+20261126,Thursday,Clapham Common,7474,6649
+20261126,Thursday,Clapham High Street,2711,3136
+20261126,Thursday,Clapham Junction,33227,33058
+20261126,Thursday,Clapham North,4744,3737
+20261126,Thursday,Clapham South,7312,5223
+20261126,Thursday,Clapton,3172,2819
+20261126,Thursday,Cockfosters,849,643
+20261126,Thursday,Colindale,7923,6300
+20261126,Thursday,Colliers Wood,6768,4869
+20261126,Thursday,Covent Garden,3844,7843
+20261126,Thursday,Crossharbour,3137,2772
+20261126,Thursday,Crouch Hill,1563,1607
+20261126,Thursday,Croxley,911,849
+20261126,Thursday,Crystal Palace,4119,4358
+20261126,Thursday,Custom House DLR,4946,3565
+20261126,Thursday,Custom House Elizabeth Line,15842,17806
+20261126,Thursday,Cutty Sark,6690,6320
+20261126,Thursday,Cyprus,2003,1855
+20261126,Thursday,Dagenham East,3980,3171
+20261126,Thursday,Dagenham Heathway,7074,5883
+20261126,Thursday,Dalston Junction,8702,9155
+20261126,Thursday,Dalston Kingsland,5738,5701
+20261126,Thursday,Debden,2010,1705
+20261126,Thursday,Denmark Hill,9936,9907
+20261126,Thursday,Deptford Bridge,2566,2190
+20261126,Thursday,Devons Road,2888,2890
+20261126,Thursday,Dollis Hill,4676,3739
+20261126,Thursday,Ealing Broadway,26388,30317
+20261126,Thursday,Ealing Common,1559,1394
+20261126,Thursday,Earls Court,19967,20999
+20261126,Thursday,East Acton,3739,2782
+20261126,Thursday,East Finchley,6719,5411
+20261126,Thursday,East Ham,14086,11633
+20261126,Thursday,East India,3854,3401
+20261126,Thursday,East Putney,4592,4142
+20261126,Thursday,Eastcote,2380,2091
+20261126,Thursday,Edgware,5428,4723
+20261126,Thursday,Edgware Road B,4320,4041
+20261126,Thursday,Edgware Road C&H,6456,7934
+20261126,Thursday,Edmonton Green,5686,5373
+20261126,Thursday,Elephant & Castle,13352,12426
+20261126,Thursday,Elm Park,3873,2967
+20261126,Thursday,Elverson Road,1173,815
+20261126,Thursday,Embankment,17119,21771
+20261126,Thursday,Emerson Park,493,290
+20261126,Thursday,Enfield Town,4069,3789
+20261126,Thursday,Epping,2769,1938
+20261126,Thursday,Euston,43955,44983
+20261126,Thursday,Euston NR,19402,16280
+20261126,Thursday,Euston Square,13676,16869
+20261126,Thursday,Fairlop,1111,852
+20261126,Thursday,Farringdon,94978,86863
+20261126,Thursday,Finchley Central,5523,4859
+20261126,Thursday,Finchley Road,9254,7656
+20261126,Thursday,Finchley Road & Frognal,2800,2798
+20261126,Thursday,Finsbury Park,26423,24330
+20261126,Thursday,Forest Gate,10398,11010
+20261126,Thursday,Forest Hill,6334,5514
+20261126,Thursday,Fulham Broadway,6706,6252
+20261126,Thursday,Gallions Reach,2022,1769
+20261126,Thursday,Gants Hill,5944,3931
+20261126,Thursday,Gidea Park,5180,4940
+20261126,Thursday,Gloucester Road,12756,12255
+20261126,Thursday,Golders Green,7363,6801
+20261126,Thursday,Goldhawk Road,2418,2196
+20261126,Thursday,Goodge Street,5952,7198
+20261126,Thursday,Goodmayes,7191,7417
+20261126,Thursday,Gospel Oak,4806,4807
+20261126,Thursday,Grange Hill,509,275
+20261126,Thursday,Great Portland Street,5164,7095
+20261126,Thursday,Green Park,36515,47314
+20261126,Thursday,Greenford,4077,2693
+20261126,Thursday,Greenwich,5779,5212
+20261126,Thursday,Gunnersbury,5412,4588
+20261126,Thursday,Hackney Central,6330,6378
+20261126,Thursday,Hackney Downs,4462,4153
+20261126,Thursday,Hackney Wick,4068,4133
+20261126,Thursday,Haggerston,4671,4591
+20261126,Thursday,Hainault,3658,2910
+20261126,Thursday,Hammersmith C&H,10967,10663
+20261126,Thursday,Hammersmith D&P,17890,18216
+20261126,Thursday,Hampstead,4101,4559
+20261126,Thursday,Hampstead Heath,4098,4359
+20261126,Thursday,Hanger Lane,3216,1768
+20261126,Thursday,Hanwell,3057,2881
+20261126,Thursday,Harlesden,2453,2302
+20261126,Thursday,Harold Wood,6318,6045
+20261126,Thursday,Harringay Green Lanes,2354,2405
+20261126,Thursday,Harrow & Wealdstone,7403,7954
+20261126,Thursday,Harrow-on-the-Hill,10585,10347
+20261126,Thursday,Hatch End,1009,1326
+20261126,Thursday,Hatton Cross,2515,2006
+20261126,Thursday,Hayes & Harlington,12500,13695
+20261126,Thursday,Headstone Lane,698,748
+20261126,Thursday,Heathrow T2&3 TfL Rail/HEx,13193,10484
+20261126,Thursday,Heathrow T4 TfL Rail/HEx,4330,3975
+20261126,Thursday,Heathrow T5 TfL Rail/HEx,8326,6669
+20261126,Thursday,Heathrow Terminal 4,712,606
+20261126,Thursday,Heathrow Terminal 5,3030,2162
+20261126,Thursday,Heathrow Terminals 2&3,4062,2882
+20261126,Thursday,Hendon Central,6631,5255
+20261126,Thursday,Heron Quays,5242,4920
+20261126,Thursday,High Barnet,4231,3605
+20261126,Thursday,High Street Kensington,8383,9376
+20261126,Thursday,Highams Park,4861,5082
+20261126,Thursday,Highbury & Islington,20877,21001
+20261126,Thursday,Highgate,5453,4244
+20261126,Thursday,Hillingdon,1516,1187
+20261126,Thursday,Holborn,7462,20080
+20261126,Thursday,Holland Park,1745,2059
+20261126,Thursday,Holloway Road,2874,2050
+20261126,Thursday,Homerton,5402,5259
+20261126,Thursday,Honor Oak Park,3572,3113
+20261126,Thursday,Hornchurch,2186,1908
+20261126,Thursday,Hounslow Central,2444,1558
+20261126,Thursday,Hounslow East,2352,1635
+20261126,Thursday,Hounslow West,2256,1306
+20261126,Thursday,Hoxton,5462,5567
+20261126,Thursday,Hyde Park Corner,1926,3712
+20261126,Thursday,Ickenham,841,853
+20261126,Thursday,Ilford,17707,22566
+20261126,Thursday,Imperial Wharf,3762,3411
+20261126,Thursday,Island Gardens,2499,1905
+20261126,Thursday,Iver,290,296
+20261126,Thursday,Kennington,5404,4448
+20261126,Thursday,Kensal Green,639,1125
+20261126,Thursday,Kensal Rise,3911,3570
+20261126,Thursday,Kensington Olympia,7618,9788
+20261126,Thursday,Kentish Town,9318,8975
+20261126,Thursday,Kentish Town West,2504,2450
+20261126,Thursday,Kenton,1794,2199
+20261126,Thursday,Kew Gardens,4751,4200
+20261126,Thursday,Kilburn,7069,5991
+20261126,Thursday,Kilburn High Road,791,1095
+20261126,Thursday,Kilburn Park,3345,2504
+20261126,Thursday,King George V,1759,1530
+20261126,Thursday,Kings Cross St Pancras,80013,79501
+20261126,Thursday,Kingsbury,4416,4172
+20261126,Thursday,Knightsbridge,6478,9706
+20261126,Thursday,Ladbroke Grove,5935,6090
+20261126,Thursday,Lambeth North,2720,2535
+20261126,Thursday,Lancaster Gate,1764,1335
+20261126,Thursday,Langdon Park,2863,2457
+20261126,Thursday,Langley Berks,863,884
+20261126,Thursday,Latimer Road,2418,2428
+20261126,Thursday,Leicester Square,13402,22175
+20261126,Thursday,Lewisham DLR,7093,5941
+20261126,Thursday,Leyton,9876,6707
+20261126,Thursday,Leyton Midland Road,2371,2463
+20261126,Thursday,Leytonstone,8497,7054
+20261126,Thursday,Leytonstone High Road,1720,1886
+20261126,Thursday,Limehouse DLR,7449,6442
+20261126,Thursday,Liverpool St NR,51268,41393
+20261126,Thursday,Liverpool Street,98688,104317
+20261126,Thursday,London Bridge,64471,61451
+20261126,Thursday,London City Airport,4218,3658
+20261126,Thursday,London Fields,2604,2754
+20261126,Thursday,Loughton,2703,2078
+20261126,Thursday,Maida Vale,3401,2693
+20261126,Thursday,Maidenhead,2698,2698
+20261126,Thursday,Manor House,4272,2481
+20261126,Thursday,Manor Park,7401,8661
+20261126,Thursday,Mansion House,5566,6819
+20261126,Thursday,Marble Arch,2474,6658
+20261126,Thursday,Maryland,7267,7532
+20261126,Thursday,Marylebone,10506,9975
+20261126,Thursday,Mile End,12914,10596
+20261126,Thursday,Mill Hill East,1575,1130
+20261126,Thursday,Monument,14005,11810
+20261126,Thursday,Moor Park,876,1583
+20261126,Thursday,Moorgate,52327,55618
+20261126,Thursday,Morden,10046,7602
+20261126,Thursday,Mornington Crescent,2744,2779
+20261126,Thursday,Mudchute,1962,1558
+20261126,Thursday,Neasden,3616,3111
+20261126,Thursday,New Cross,4236,4592
+20261126,Thursday,New Cross Gate,6169,6566
+20261126,Thursday,Newbury Park,3984,2620
+20261126,Thursday,Nine Elms,4942,3969
+20261126,Thursday,North Acton,6918,4973
+20261126,Thursday,North Ealing,371,314
+20261126,Thursday,North Greenwich,19703,20714
+20261126,Thursday,North Harrow,1752,1276
+20261126,Thursday,North Wembley,1115,1358
+20261126,Thursday,Northfields,2042,1303
+20261126,Thursday,Northolt,5360,2977
+20261126,Thursday,Northwick Park,3789,3414
+20261126,Thursday,Northwood,2395,2144
+20261126,Thursday,Northwood Hills,1622,1276
+20261126,Thursday,Norwood Junction,8773,9536
+20261126,Thursday,Notting Hill Gate,10160,10952
+20261126,Thursday,Oakwood,1418,1063
+20261126,Thursday,Old Street,16947,18799
+20261126,Thursday,Osterley,1046,682
+20261126,Thursday,Oval,5453,4644
+20261126,Thursday,Oxford Circus,46908,73298
+20261126,Thursday,Paddington,34478,36000
+20261126,Thursday,Paddington EL,57947,58149
+20261126,Thursday,Park Royal,777,754
+20261126,Thursday,Parsons Green,5906,5004
+20261126,Thursday,Peckham Rye,9570,9570
+20261126,Thursday,Penge West,864,956
+20261126,Thursday,Perivale,1963,1209
+20261126,Thursday,Piccadilly Circus,16744,21860
+20261126,Thursday,Pimlico,8628,8494
+20261126,Thursday,Pinner,2488,1862
+20261126,Thursday,Plaistow,6649,5015
+20261126,Thursday,Pontoon Dock DLR,2967,2644
+20261126,Thursday,Poplar,1609,1485
+20261126,Thursday,Preston Road,3069,2740
+20261126,Thursday,Prince Regent,1072,934
+20261126,Thursday,Pudding Mill Lane,2956,2726
+20261126,Thursday,Putney Bridge,3885,3775
+20261126,Thursday,Queens Park,6581,6407
+20261126,Thursday,Queens Rd Peckham,4586,4634
+20261126,Thursday,Queensbury,3816,3361
+20261126,Thursday,Queensway,3535,2785
+20261126,Thursday,Ravenscourt Park,2699,2375
+20261126,Thursday,Rayners Lane,3665,3087
+20261126,Thursday,Reading,1897,1886
+20261126,Thursday,Rectory Road,2131,1838
+20261126,Thursday,Redbridge,2330,1551
+20261126,Thursday,Regents Park,2241,2748
+20261126,Thursday,Richmond,15759,15144
+20261126,Thursday,Rickmansworth,2257,2217
+20261126,Thursday,Roding Valley,206,113
+20261126,Thursday,Romford,15635,17906
+20261126,Thursday,Rotherhithe,2639,2452
+20261126,Thursday,Royal Albert,1312,1224
+20261126,Thursday,Royal Oak,2542,2749
+20261126,Thursday,Royal Victoria,1906,1603
+20261126,Thursday,Ruislip,1510,1417
+20261126,Thursday,Ruislip Gardens,1001,647
+20261126,Thursday,Ruislip Manor,1519,1416
+20261126,Thursday,Russell Square,3977,5727
+20261126,Thursday,Seven Kings,6533,6201
+20261126,Thursday,Seven Sisters,17130,15625
+20261126,Thursday,Shadwell DLR,7122,6349
+20261126,Thursday,Shadwell LO,6704,7100
+20261126,Thursday,Shenfield,4228,4372
+20261126,Thursday,Shepherds Bush,7127,6291
+20261126,Thursday,Shepherds Bush LO,12502,11636
+20261126,Thursday,Shepherds Bush Market,4427,4410
+20261126,Thursday,Shoreditch High Street,11014,10845
+20261126,Thursday,Silver Street,3922,3459
+20261126,Thursday,Sloane Square,16250,18617
+20261126,Thursday,Slough,3142,3211
+20261126,Thursday,Snaresbrook,2013,1168
+20261126,Thursday,South Acton,1133,1058
+20261126,Thursday,South Ealing,1676,1223
+20261126,Thursday,South Hampstead,571,693
+20261126,Thursday,South Harrow,1609,1036
+20261126,Thursday,South Kensington,23358,28986
+20261126,Thursday,South Kenton,597,687
+20261126,Thursday,South Quay,4842,4096
+20261126,Thursday,South Ruislip,1937,1520
+20261126,Thursday,South Tottenham,2231,2520
+20261126,Thursday,South Wimbledon,4549,3503
+20261126,Thursday,South Woodford,4400,2706
+20261126,Thursday,Southall,9995,10772
+20261126,Thursday,Southbury,1702,1854
+20261126,Thursday,Southfields,5187,4130
+20261126,Thursday,Southgate,2710,2193
+20261126,Thursday,Southwark,10043,11353
+20261126,Thursday,St James Street,3067,3840
+20261126,Thursday,St James's Park,9210,11679
+20261126,Thursday,St Johns Wood,8199,8405
+20261126,Thursday,St Pauls,1924,10153
+20261126,Thursday,Stamford Brook,2509,2023
+20261126,Thursday,Stamford Hill,1240,1258
+20261126,Thursday,Stanmore,3780,3315
+20261126,Thursday,Star Lane DLR,1421,1356
+20261126,Thursday,Stepney Green,6419,5914
+20261126,Thursday,Stockwell,10067,7714
+20261126,Thursday,Stoke Newington,2422,2124
+20261126,Thursday,Stonebridge Park,2066,2364
+20261126,Thursday,Stratford,76836,81884
+20261126,Thursday,Stratford High Street,784,897
+20261126,Thursday,Stratford International,3644,3021
+20261126,Thursday,Sudbury Hill,1209,626
+20261126,Thursday,Sudbury Town,1267,530
+20261126,Thursday,Surrey Quays,6652,6430
+20261126,Thursday,Swiss Cottage,7413,7052
+20261126,Thursday,Sydenham SR,4491,5111
+20261126,Thursday,Taplow,362,329
+20261126,Thursday,Temple,9255,12067
+20261126,Thursday,Theobalds Grove,1132,1112
+20261126,Thursday,Theydon Bois,758,554
+20261126,Thursday,Tooting Bec,7553,5001
+20261126,Thursday,Tooting Broadway,14610,11427
+20261126,Thursday,Tottenham Court Road,107413,102905
+20261126,Thursday,Tottenham Hale,18594,15322
+20261126,Thursday,Totteridge & Whetstone,2746,2217
+20261126,Thursday,Tower Gateway,4097,3144
+20261126,Thursday,Tower Hill,14511,14996
+20261126,Thursday,Tufnell Park,3814,2914
+20261126,Thursday,Turkey Street,1672,1621
+20261126,Thursday,Turnham Green,5064,4504
+20261126,Thursday,Turnpike Lane,5432,3481
+20261126,Thursday,Twyford,750,619
+20261126,Thursday,Upminster,6397,6594
+20261126,Thursday,Upminster Bridge,1250,1106
+20261126,Thursday,Upney,2928,2338
+20261126,Thursday,Upper Holloway,2427,2260
+20261126,Thursday,Upton Park,12015,9556
+20261126,Thursday,Uxbridge,6285,5518
+20261126,Thursday,Vauxhall,30170,25704
+20261126,Thursday,Victoria,65903,65495
+20261126,Thursday,W Silvertown,2879,2553
+20261126,Thursday,Walthamstow Central,18840,18361
+20261126,Thursday,Walthamstow Queens Road,1730,1942
+20261126,Thursday,Wandsworth Road,1253,1167
+20261126,Thursday,Wanstead,2240,3211
+20261126,Thursday,Wanstead Park,2565,2415
+20261126,Thursday,Wapping,2975,2989
+20261126,Thursday,Warren Street,18618,21470
+20261126,Thursday,Warwick Avenue,3596,2795
+20261126,Thursday,Waterloo,76864,63301
+20261126,Thursday,Watford High Street,1772,1649
+20261126,Thursday,Watford Junction,8045,7740
+20261126,Thursday,Watford Met,1972,1829
+20261126,Thursday,Wembley Central,4974,6625
+20261126,Thursday,Wembley Park,22205,20695
+20261126,Thursday,West Acton,1327,936
+20261126,Thursday,West Brompton,7589,6414
+20261126,Thursday,West Croydon,6316,5576
+20261126,Thursday,West Drayton,5254,5600
+20261126,Thursday,West Ealing,4231,4540
+20261126,Thursday,West Finchley,1677,1234
+20261126,Thursday,West Ham,7310,6737
+20261126,Thursday,West Hampstead,10744,8436
+20261126,Thursday,West Hampstead LO,6973,7346
+20261126,Thursday,West Harrow,1099,947
+20261126,Thursday,West India Quay,1460,1267
+20261126,Thursday,West Kensington,5183,3353
+20261126,Thursday,West Ruislip,1587,1371
+20261126,Thursday,Westbourne Park,4635,4055
+20261126,Thursday,Westferry,3956,3077
+20261126,Thursday,Westminster,18761,24249
+20261126,Thursday,White City,9341,10829
+20261126,Thursday,White Hart Lane,3479,3200
+20261126,Thursday,Whitechapel,30218,31560
+20261126,Thursday,Willesden Green,6941,5966
+20261126,Thursday,Willesden Junction,6055,6878
+20261126,Thursday,Wimbledon,23848,24815
+20261126,Thursday,Wimbledon Park,1732,1646
+20261126,Thursday,Wood Green,7827,4934
+20261126,Thursday,Wood Lane,7791,7983
+20261126,Thursday,Wood Street,3709,3640
+20261126,Thursday,Woodford,5133,3360
+20261126,Thursday,Woodgrange Park,1471,1336
+20261126,Thursday,Woodside Park,3176,2238
+20261126,Thursday,Woolwich Arsenal DLR,6455,6880
+20261126,Thursday,Woolwich Arsenal NR,2282,2108
+20261126,Thursday,Woolwich Elizabeth Line,21165,20591
+20261127,Friday,Abbey Road DLR,994,913
+20261127,Friday,Abbey Wood,19218,17646
+20261127,Friday,Acton Central,2867,2558
+20261127,Friday,Acton Main Line,8878,6792
+20261127,Friday,Acton Town,3879,4559
+20261127,Friday,Aldgate,5781,9624
+20261127,Friday,Aldgate East,15296,14231
+20261127,Friday,All Saints,1550,1363
+20261127,Friday,Alperton,604,1404
+20261127,Friday,Amersham,2439,2457
+20261127,Friday,Anerley,1288,1076
+20261127,Friday,Angel,13882,14866
+20261127,Friday,Archway,8954,8698
+20261127,Friday,Arnos Grove,2110,3222
+20261127,Friday,Arsenal,1556,2090
+20261127,Friday,Baker Street,30803,30198
+20261127,Friday,Balham,11456,12119
+20261127,Friday,Bank,28848,27597
+20261127,Friday,Barbican,5835,5143
+20261127,Friday,Barking,22112,22071
+20261127,Friday,Barking Riverside,1764,1416
+20261127,Friday,Barkingside,1047,1423
+20261127,Friday,Barons Court,4556,4359
+20261127,Friday,Battersea Power Station,12664,11248
+20261127,Friday,Bayswater,5674,6090
+20261127,Friday,Beckton,1822,1749
+20261127,Friday,Beckton Park,659,552
+20261127,Friday,Becontree,3817,3932
+20261127,Friday,Belsize Park,6165,6186
+20261127,Friday,Bermondsey,10395,10802
+20261127,Friday,Bethnal Green,9630,10202
+20261127,Friday,Bethnal Green NR,2724,3112
+20261127,Friday,Blackfriars,12249,10410
+20261127,Friday,Blackhorse Road,12578,12391
+20261127,Friday,Blackwall,1518,1327
+20261127,Friday,Bond Street,96477,102329
+20261127,Friday,Borough,4448,4623
+20261127,Friday,Boston Manor,674,1136
+20261127,Friday,Bounds Green,2326,4080
+20261127,Friday,Bow Church,3173,2596
+20261127,Friday,Bow Road,4482,4893
+20261127,Friday,Brent Cross,2038,2249
+20261127,Friday,Brentwood,4847,4488
+20261127,Friday,Brixton,23573,26741
+20261127,Friday,Brockley,5021,4935
+20261127,Friday,Bromley-by-Bow,4555,4541
+20261127,Friday,Brondesbury,4188,3683
+20261127,Friday,Brondesbury Park,1932,1849
+20261127,Friday,Bruce Grove,2638,2178
+20261127,Friday,Buckhurst Hill,1707,1732
+20261127,Friday,Burnham Bucks,1295,1202
+20261127,Friday,Burnt Oak,3021,3551
+20261127,Friday,Bush Hill Park,2080,1757
+20261127,Friday,Bushey,1981,1634
+20261127,Friday,Caledonian Road,3220,3755
+20261127,Friday,Caledonian Road & Barnsbury,2802,3020
+20261127,Friday,Cambridge Heath,1815,1912
+20261127,Friday,Camden Road,6337,7567
+20261127,Friday,Camden Town,22561,22726
+20261127,Friday,Canada Water,12846,13290
+20261127,Friday,Canary Wharf,42625,41777
+20261127,Friday,Canary Wharf DLR,10583,11659
+20261127,Friday,Canary Wharf Elizabeth Line,31171,31522
+20261127,Friday,Canning Town,17779,19100
+20261127,Friday,Cannon Street,4817,4136
+20261127,Friday,Canonbury,4737,4342
+20261127,Friday,Canons Park,2882,2918
+20261127,Friday,Carpenders Park,1883,1840
+20261127,Friday,Chadwell Heath,8813,7790
+20261127,Friday,Chalfont & Latimer,1377,1293
+20261127,Friday,Chalk Farm,5976,5062
+20261127,Friday,Chancery Lane,4835,2103
+20261127,Friday,Charing Cross,21813,19486
+20261127,Friday,Chesham,659,700
+20261127,Friday,Cheshunt,3079,3057
+20261127,Friday,Chigwell,283,224
+20261127,Friday,Chingford,4463,4017
+20261127,Friday,Chiswick Park,1735,2168
+20261127,Friday,Chorleywood,1046,869
+20261127,Friday,Clapham Common,8918,10430
+20261127,Friday,Clapham High Street,3067,2900
+20261127,Friday,Clapham Junction,34014,33252
+20261127,Friday,Clapham North,5835,6513
+20261127,Friday,Clapham South,6770,7230
+20261127,Friday,Clapton,3085,2800
+20261127,Friday,Cockfosters,984,1147
+20261127,Friday,Colindale,7232,7577
+20261127,Friday,Colliers Wood,6048,6567
+20261127,Friday,Covent Garden,16190,13819
+20261127,Friday,Crossharbour,3171,2808
+20261127,Friday,Crouch Hill,1595,1599
+20261127,Friday,Croxley,773,850
+20261127,Friday,Crystal Palace,3684,3567
+20261127,Friday,Custom House DLR,4687,3205
+20261127,Friday,Custom House Elizabeth Line,16131,17016
+20261127,Friday,Cutty Sark,6933,6301
+20261127,Friday,Cyprus,1221,1020
+20261127,Friday,Dagenham East,3463,3409
+20261127,Friday,Dagenham Heathway,5969,6514
+20261127,Friday,Dalston Junction,8718,9492
+20261127,Friday,Dalston Kingsland,8157,8316
+20261127,Friday,Debden,2022,2013
+20261127,Friday,Denmark Hill,9227,8855
+20261127,Friday,Deptford Bridge,2552,2336
+20261127,Friday,Devons Road,3132,2632
+20261127,Friday,Dollis Hill,4832,4511
+20261127,Friday,Ealing Broadway,28589,28506
+20261127,Friday,Ealing Common,1486,1625
+20261127,Friday,Earls Court,22727,27266
+20261127,Friday,East Acton,2879,3375
+20261127,Friday,East Finchley,6314,6719
+20261127,Friday,East Ham,12850,13902
+20261127,Friday,East India,3700,3459
+20261127,Friday,East Putney,4763,5865
+20261127,Friday,Eastcote,2250,2382
+20261127,Friday,Edgware,4571,4974
+20261127,Friday,Edgware Road B,4557,4789
+20261127,Friday,Edgware Road C&H,6812,7677
+20261127,Friday,Edmonton Green,5484,5296
+20261127,Friday,Elephant & Castle,14305,15979
+20261127,Friday,Elm Park,3139,3403
+20261127,Friday,Elverson Road,1113,831
+20261127,Friday,Embankment,23686,22890
+20261127,Friday,Emerson Park,440,271
+20261127,Friday,Enfield Town,4123,3708
+20261127,Friday,Epping,2769,2713
+20261127,Friday,Euston,51606,50105
+20261127,Friday,Euston NR,16022,20291
+20261127,Friday,Euston Square,15080,14598
+20261127,Friday,Fairlop,800,1037
+20261127,Friday,Farringdon,69308,70663
+20261127,Friday,Finchley Central,5362,5826
+20261127,Friday,Finchley Road,9852,9352
+20261127,Friday,Finchley Road & Frognal,3190,3406
+20261127,Friday,Finsbury Park,29485,26938
+20261127,Friday,Forest Gate,11461,10198
+20261127,Friday,Forest Hill,6206,5461
+20261127,Friday,Fulham Broadway,7700,6913
+20261127,Friday,Gallions Reach,1946,1691
+20261127,Friday,Gants Hill,4500,5285
+20261127,Friday,Gidea Park,5056,4591
+20261127,Friday,Gloucester Road,14881,13741
+20261127,Friday,Golders Green,6934,7512
+20261127,Friday,Goldhawk Road,2629,2620
+20261127,Friday,Goodge Street,6460,5372
+20261127,Friday,Goodmayes,7527,6986
+20261127,Friday,Gospel Oak,3880,3665
+20261127,Friday,Grange Hill,557,369
+20261127,Friday,Great Portland Street,6493,5109
+20261127,Friday,Green Park,50204,56613
+20261127,Friday,Greenford,3272,3206
+20261127,Friday,Greenwich,5527,4928
+20261127,Friday,Gunnersbury,5236,5157
+20261127,Friday,Hackney Central,8705,8924
+20261127,Friday,Hackney Downs,4039,3980
+20261127,Friday,Hackney Wick,5290,6084
+20261127,Friday,Haggerston,4732,4958
+20261127,Friday,Hainault,2902,3717
+20261127,Friday,Hammersmith C&H,11820,12363
+20261127,Friday,Hammersmith D&P,23782,21440
+20261127,Friday,Hampstead,4597,5065
+20261127,Friday,Hampstead Heath,5364,5689
+20261127,Friday,Hanger Lane,2194,2155
+20261127,Friday,Hanwell,3321,2561
+20261127,Friday,Harlesden,3073,3291
+20261127,Friday,Harold Wood,6256,5802
+20261127,Friday,Harringay Green Lanes,2565,2555
+20261127,Friday,Harrow & Wealdstone,8537,6847
+20261127,Friday,Harrow-on-the-Hill,10961,11891
+20261127,Friday,Hatch End,1344,1094
+20261127,Friday,Hatton Cross,2125,3307
+20261127,Friday,Hayes & Harlington,14295,13087
+20261127,Friday,Headstone Lane,997,803
+20261127,Friday,Heathrow T2&3 TfL Rail/HEx,12333,11941
+20261127,Friday,Heathrow T4 TfL Rail/HEx,4172,3809
+20261127,Friday,Heathrow T5 TfL Rail/HEx,8101,8462
+20261127,Friday,Heathrow Terminal 4,1326,1017
+20261127,Friday,Heathrow Terminal 5,4261,1845
+20261127,Friday,Heathrow Terminals 2&3,6313,3243
+20261127,Friday,Hendon Central,5527,5755
+20261127,Friday,Heron Quays,4997,4857
+20261127,Friday,High Barnet,4134,4455
+20261127,Friday,High Street Kensington,11448,11386
+20261127,Friday,Highams Park,4890,4489
+20261127,Friday,Highbury & Islington,23208,24141
+20261127,Friday,Highgate,5009,5747
+20261127,Friday,Hillingdon,1283,1344
+20261127,Friday,Holborn,16923,10359
+20261127,Friday,Holland Park,1369,1239
+20261127,Friday,Holloway Road,3517,4047
+20261127,Friday,Homerton,6901,6379
+20261127,Friday,Honor Oak Park,3410,3348
+20261127,Friday,Hornchurch,1814,2098
+20261127,Friday,Hounslow Central,1641,3008
+20261127,Friday,Hounslow East,1844,3336
+20261127,Friday,Hounslow West,1576,2796
+20261127,Friday,Hoxton,5880,6490
+20261127,Friday,Hyde Park Corner,8297,5791
+20261127,Friday,Ickenham,872,983
+20261127,Friday,Ilford,22733,19927
+20261127,Friday,Imperial Wharf,4115,4345
+20261127,Friday,Island Gardens,2600,2041
+20261127,Friday,Iver,286,255
+20261127,Friday,Kennington,5591,7484
+20261127,Friday,Kensal Green,1910,2263
+20261127,Friday,Kensal Rise,4654,4424
+20261127,Friday,Kensington Olympia,9318,11371
+20261127,Friday,Kentish Town,9746,9397
+20261127,Friday,Kentish Town West,3178,3218
+20261127,Friday,Kenton,2551,2470
+20261127,Friday,Kew Gardens,5858,5838
+20261127,Friday,Kilburn,7210,7751
+20261127,Friday,Kilburn High Road,1575,1609
+20261127,Friday,Kilburn Park,3167,3205
+20261127,Friday,King George V,1784,1590
+20261127,Friday,Kings Cross St Pancras,108080,97301
+20261127,Friday,Kingsbury,4846,4997
+20261127,Friday,Knightsbridge,20411,11251
+20261127,Friday,Ladbroke Grove,7525,7225
+20261127,Friday,Lambeth North,3198,3122
+20261127,Friday,Lancaster Gate,1339,1502
+20261127,Friday,Langdon Park,3084,2674
+20261127,Friday,Langley Berks,943,945
+20261127,Friday,Latimer Road,2532,2419
+20261127,Friday,Leicester Square,44836,36439
+20261127,Friday,Lewisham DLR,6855,5722
+20261127,Friday,Leyton,8365,9539
+20261127,Friday,Leyton Midland Road,2597,2376
+20261127,Friday,Leytonstone,7620,8960
+20261127,Friday,Leytonstone High Road,1955,1835
+20261127,Friday,Limehouse DLR,7541,6764
+20261127,Friday,Liverpool St NR,39007,39657
+20261127,Friday,Liverpool Street,91290,90711
+20261127,Friday,London Bridge,81491,75657
+20261127,Friday,London City Airport,4399,3555
+20261127,Friday,London Fields,2608,2761
+20261127,Friday,Loughton,2591,2677
+20261127,Friday,Maida Vale,3315,3286
+20261127,Friday,Maidenhead,2322,2362
+20261127,Friday,Manor House,3946,5970
+20261127,Friday,Manor Park,9177,7317
+20261127,Friday,Mansion House,4584,4460
+20261127,Friday,Marble Arch,12779,7853
+20261127,Friday,Maryland,8155,6842
+20261127,Friday,Marylebone,11142,10856
+20261127,Friday,Mile End,13231,13489
+20261127,Friday,Mill Hill East,1257,1267
+20261127,Friday,Monument,12676,9942
+20261127,Friday,Moor Park,959,928
+20261127,Friday,Moorgate,34716,39709
+20261127,Friday,Morden,8634,10155
+20261127,Friday,Mornington Crescent,3400,2872
+20261127,Friday,Mudchute,1954,1624
+20261127,Friday,Neasden,3478,3407
+20261127,Friday,New Cross,4089,3931
+20261127,Friday,New Cross Gate,6033,6296
+20261127,Friday,Newbury Park,3015,3619
+20261127,Friday,Nine Elms,4925,5150
+20261127,Friday,North Acton,5514,6619
+20261127,Friday,North Ealing,254,255
+20261127,Friday,North Greenwich,37388,42823
+20261127,Friday,North Harrow,1537,1738
+20261127,Friday,North Wembley,1927,1812
+20261127,Friday,Northfields,1229,2196
+20261127,Friday,Northolt,3853,3849
+20261127,Friday,Northwick Park,3171,3241
+20261127,Friday,Northwood,2398,2440
+20261127,Friday,Northwood Hills,1591,1713
+20261127,Friday,Norwood Junction,6756,5868
+20261127,Friday,Notting Hill Gate,12825,12113
+20261127,Friday,Oakwood,1121,1996
+20261127,Friday,Old Street,18802,19185
+20261127,Friday,Osterley,792,1302
+20261127,Friday,Oval,5740,5947
+20261127,Friday,Oxford Circus,64274,82257
+20261127,Friday,Paddington,40963,40080
+20261127,Friday,Paddington EL,51348,54546
+20261127,Friday,Park Royal,524,766
+20261127,Friday,Parsons Green,5659,6351
+20261127,Friday,Peckham Rye,10236,10903
+20261127,Friday,Penge West,917,800
+20261127,Friday,Perivale,1525,1575
+20261127,Friday,Piccadilly Circus,42800,32380
+20261127,Friday,Pimlico,8921,8934
+20261127,Friday,Pinner,2164,2623
+20261127,Friday,Plaistow,5805,6044
+20261127,Friday,Pontoon Dock DLR,3005,2914
+20261127,Friday,Poplar,1350,1377
+20261127,Friday,Preston Road,2714,3093
+20261127,Friday,Prince Regent,1515,1483
+20261127,Friday,Pudding Mill Lane,3194,2751
+20261127,Friday,Putney Bridge,3847,4716
+20261127,Friday,Queens Park,6109,6040
+20261127,Friday,Queens Rd Peckham,4786,4640
+20261127,Friday,Queensbury,4088,4316
+20261127,Friday,Queensway,2495,3252
+20261127,Friday,Ravenscourt Park,2857,2754
+20261127,Friday,Rayners Lane,3034,3427
+20261127,Friday,Reading,1789,1905
+20261127,Friday,Rectory Road,2042,1865
+20261127,Friday,Redbridge,2194,2173
+20261127,Friday,Regents Park,2168,2217
+20261127,Friday,Richmond,17910,17533
+20261127,Friday,Rickmansworth,2408,2334
+20261127,Friday,Roding Valley,135,128
+20261127,Friday,Romford,18280,18103
+20261127,Friday,Rotherhithe,2969,2671
+20261127,Friday,Royal Albert,1542,1571
+20261127,Friday,Royal Oak,2620,2964
+20261127,Friday,Royal Victoria,1978,1627
+20261127,Friday,Ruislip,1525,1686
+20261127,Friday,Ruislip Gardens,739,738
+20261127,Friday,Ruislip Manor,1555,1667
+20261127,Friday,Russell Square,7757,6435
+20261127,Friday,Seven Kings,6860,5916
+20261127,Friday,Seven Sisters,17102,17600
+20261127,Friday,Shadwell DLR,6437,6321
+20261127,Friday,Shadwell LO,6749,6667
+20261127,Friday,Shenfield,3847,3947
+20261127,Friday,Shepherds Bush,9125,6903
+20261127,Friday,Shepherds Bush LO,14875,16610
+20261127,Friday,Shepherds Bush Market,5498,5248
+20261127,Friday,Shoreditch High Street,9576,11560
+20261127,Friday,Silver Street,3926,3488
+20261127,Friday,Sloane Square,20977,19264
+20261127,Friday,Slough,3045,3100
+20261127,Friday,Snaresbrook,1934,1425
+20261127,Friday,South Acton,1418,1129
+20261127,Friday,South Ealing,1266,1951
+20261127,Friday,South Hampstead,1130,1140
+20261127,Friday,South Harrow,814,1277
+20261127,Friday,South Kensington,34896,30720
+20261127,Friday,South Kenton,960,846
+20261127,Friday,South Quay,4118,3816
+20261127,Friday,South Ruislip,1719,1579
+20261127,Friday,South Tottenham,2411,2567
+20261127,Friday,South Wimbledon,4023,4241
+20261127,Friday,South Woodford,4080,3671
+20261127,Friday,Southall,11680,10410
+20261127,Friday,Southbury,1634,1911
+20261127,Friday,Southfields,4490,4922
+20261127,Friday,Southgate,2006,3489
+20261127,Friday,Southwark,11266,11936
+20261127,Friday,St James Street,3307,2843
+20261127,Friday,St James's Park,10227,9704
+20261127,Friday,St Johns Wood,9108,8913
+20261127,Friday,St Pauls,6147,2988
+20261127,Friday,Stamford Brook,2408,2464
+20261127,Friday,Stamford Hill,1278,1102
+20261127,Friday,Stanmore,4444,4503
+20261127,Friday,Star Lane DLR,1447,1382
+20261127,Friday,Stepney Green,6486,6478
+20261127,Friday,Stockwell,10278,10293
+20261127,Friday,Stoke Newington,2400,2162
+20261127,Friday,Stonebridge Park,3243,3230
+20261127,Friday,Stratford,96003,95461
+20261127,Friday,Stratford High Street,807,899
+20261127,Friday,Stratford International,3609,3310
+20261127,Friday,Sudbury Hill,342,929
+20261127,Friday,Sudbury Town,300,858
+20261127,Friday,Surrey Quays,7126,6601
+20261127,Friday,Swiss Cottage,8408,8198
+20261127,Friday,Sydenham SR,4001,4794
+20261127,Friday,Taplow,346,299
+20261127,Friday,Temple,10209,9655
+20261127,Friday,Theobalds Grove,1148,1089
+20261127,Friday,Theydon Bois,705,729
+20261127,Friday,Tooting Bec,6856,7390
+20261127,Friday,Tooting Broadway,14214,15050
+20261127,Friday,Tottenham Court Road,118893,124760
+20261127,Friday,Tottenham Hale,20202,18599
+20261127,Friday,Totteridge & Whetstone,2575,2755
+20261127,Friday,Tower Gateway,3287,3150
+20261127,Friday,Tower Hill,18181,19680
+20261127,Friday,Tufnell Park,4152,4211
+20261127,Friday,Turkey Street,1711,1559
+20261127,Friday,Turnham Green,5397,5868
+20261127,Friday,Turnpike Lane,4489,7864
+20261127,Friday,Twyford,565,486
+20261127,Friday,Upminster,6160,6135
+20261127,Friday,Upminster Bridge,977,1003
+20261127,Friday,Upney,2634,2626
+20261127,Friday,Upper Holloway,2436,2459
+20261127,Friday,Upton Park,10146,10685
+20261127,Friday,Uxbridge,5733,5513
+20261127,Friday,Vauxhall,30531,29436
+20261127,Friday,Victoria,71791,73457
+20261127,Friday,W Silvertown,2866,2884
+20261127,Friday,Walthamstow Central,18934,19685
+20261127,Friday,Walthamstow Queens Road,1702,1798
+20261127,Friday,Wandsworth Road,1335,1150
+20261127,Friday,Wanstead,2279,3778
+20261127,Friday,Wanstead Park,2465,2646
+20261127,Friday,Wapping,3278,3021
+20261127,Friday,Warren Street,18140,16802
+20261127,Friday,Warwick Avenue,3511,3520
+20261127,Friday,Waterloo,84462,86438
+20261127,Friday,Watford High Street,2233,2106
+20261127,Friday,Watford Junction,7704,6888
+20261127,Friday,Watford Met,1657,1795
+20261127,Friday,Wembley Central,7842,7821
+20261127,Friday,Wembley Park,27008,27749
+20261127,Friday,West Acton,1044,1232
+20261127,Friday,West Brompton,8072,8674
+20261127,Friday,West Croydon,6418,5926
+20261127,Friday,West Drayton,6036,5303
+20261127,Friday,West Ealing,4787,3811
+20261127,Friday,West Finchley,1571,1623
+20261127,Friday,West Ham,7396,7536
+20261127,Friday,West Hampstead,12145,11489
+20261127,Friday,West Hampstead LO,8800,9137
+20261127,Friday,West Harrow,978,983
+20261127,Friday,West India Quay,1261,1493
+20261127,Friday,West Kensington,5494,5070
+20261127,Friday,West Ruislip,1405,1308
+20261127,Friday,Westbourne Park,4800,5171
+20261127,Friday,Westferry,3985,3421
+20261127,Friday,Westminster,24785,25180
+20261127,Friday,White City,10371,13926
+20261127,Friday,White Hart Lane,3316,2890
+20261127,Friday,Whitechapel,30630,29803
+20261127,Friday,Willesden Green,7477,7744
+20261127,Friday,Willesden Junction,6947,6801
+20261127,Friday,Wimbledon,25725,24812
+20261127,Friday,Wimbledon Park,1696,2086
+20261127,Friday,Wood Green,7482,9752
+20261127,Friday,Wood Lane,11111,10372
+20261127,Friday,Wood Street,3725,3228
+20261127,Friday,Woodford,4815,4601
+20261127,Friday,Woodgrange Park,1604,1332
+20261127,Friday,Woodside Park,3122,2805
+20261127,Friday,Woolwich Arsenal DLR,6795,7083
+20261127,Friday,Woolwich Arsenal NR,2288,1831
+20261127,Friday,Woolwich Elizabeth Line,20961,20345
+20261128,Saturday,Abbey Road DLR,751,720
+20261128,Saturday,Abbey Wood,7174,5278
+20261128,Saturday,Acton Central,2489,2369
+20261128,Saturday,Acton Town,6076,6413
+20261128,Saturday,Aldgate,35,38
+20261128,Saturday,Aldgate East,18950,19579
+20261128,Saturday,All Saints,1196,1087
+20261128,Saturday,Alperton,2270,2302
+20261128,Saturday,Amersham,2089,1866
+20261128,Saturday,Anerley,355,234
+20261128,Saturday,Angel,18189,20432
+20261128,Saturday,Archway,9756,8460
+20261128,Saturday,Arnos Grove,4676,4072
+20261128,Saturday,Arsenal,3646,3451
+20261128,Saturday,Baker Street,34939,28505
+20261128,Saturday,Balham,15054,14229
+20261128,Saturday,Bank,28144,35397
+20261128,Saturday,Barbican,4,1
+20261128,Saturday,Barking,21816,21350
+20261128,Saturday,Barking Riverside,1227,1012
+20261128,Saturday,Barkingside,1392,1424
+20261128,Saturday,Barons Court,5304,4780
+20261128,Saturday,Battersea Power Station,20333,18116
+20261128,Saturday,Beckton,1297,1206
+20261128,Saturday,Beckton Park,419,347
+20261128,Saturday,Becontree,4472,4137
+20261128,Saturday,Belsize Park,5760,5658
+20261128,Saturday,Bermondsey,11146,11527
+20261128,Saturday,Bethnal Green,17858,17622
+20261128,Saturday,Bethnal Green NR,2092,2351
+20261128,Saturday,Blackfriars,15517,13922
+20261128,Saturday,Blackhorse Road,13173,12362
+20261128,Saturday,Blackwall,1647,1468
+20261128,Saturday,Bond Street,36953,65037
+20261128,Saturday,Borough,5234,5209
+20261128,Saturday,Boston Manor,2565,2465
+20261128,Saturday,Bounds Green,5928,5258
+20261128,Saturday,Bow Church,2494,2156
+20261128,Saturday,Bow Road,5417,5088
+20261128,Saturday,Brent Cross,2088,2070
+20261128,Saturday,Brixton,32119,31021
+20261128,Saturday,Brockley,2744,2280
+20261128,Saturday,Bromley-by-Bow,4505,4302
+20261128,Saturday,Brondesbury,3837,3361
+20261128,Saturday,Brondesbury Park,1414,1424
+20261128,Saturday,Bruce Grove,1975,1654
+20261128,Saturday,Buckhurst Hill,2149,2048
+20261128,Saturday,Burnham Bucks,0,1
+20261128,Saturday,Burnt Oak,3295,3191
+20261128,Saturday,Bush Hill Park,1747,1352
+20261128,Saturday,Bushey,1468,1041
+20261128,Saturday,Caledonian Road,5257,4639
+20261128,Saturday,Caledonian Road & Barnsbury,2362,2344
+20261128,Saturday,Cambridge Heath,1329,1423
+20261128,Saturday,Camden Road,6407,6280
+20261128,Saturday,Camden Town,26720,28820
+20261128,Saturday,Canada Water,20591,20466
+20261128,Saturday,Canary Wharf,44066,45485
+20261128,Saturday,Canary Wharf DLR,8610,8733
+20261128,Saturday,Canning Town,19836,20473
+20261128,Saturday,Cannon Street,4760,4364
+20261128,Saturday,Canonbury,3663,3302
+20261128,Saturday,Canons Park,2466,2418
+20261128,Saturday,Carpenders Park,1192,1252
+20261128,Saturday,Chalfont & Latimer,1162,1198
+20261128,Saturday,Chalk Farm,8018,7065
+20261128,Saturday,Chancery Lane,11700,10533
+20261128,Saturday,Charing Cross,42903,24600
+20261128,Saturday,Chesham,1014,972
+20261128,Saturday,Cheshunt,2885,2801
+20261128,Saturday,Chigwell,248,222
+20261128,Saturday,Chingford,2710,2575
+20261128,Saturday,Chiswick Park,2104,2135
+20261128,Saturday,Chorleywood,867,749
+20261128,Saturday,Clapham Common,13059,13594
+20261128,Saturday,Clapham High Street,12,0
+20261128,Saturday,Clapham Junction,28397,29581
+20261128,Saturday,Clapham North,8003,8011
+20261128,Saturday,Clapham South,8824,8437
+20261128,Saturday,Clapton,2869,2402
+20261128,Saturday,Cockfosters,4181,3343
+20261128,Saturday,Colindale,7904,7338
+20261128,Saturday,Colliers Wood,7654,7003
+20261128,Saturday,Covent Garden,12617,35281
+20261128,Saturday,Crossharbour,2942,2663
+20261128,Saturday,Crouch Hill,1224,1308
+20261128,Saturday,Croxley,731,620
+20261128,Saturday,Crystal Palace,3085,2656
+20261128,Saturday,Custom House DLR,5696,4460
+20261128,Saturday,Custom House Elizabeth Line,1,2
+20261128,Saturday,Cutty Sark,6749,5656
+20261128,Saturday,Cyprus,534,461
+20261128,Saturday,Dagenham East,3639,3271
+20261128,Saturday,Dagenham Heathway,6507,6428
+20261128,Saturday,Dalston Junction,0,2
+20261128,Saturday,Dalston Kingsland,12009,13658
+20261128,Saturday,Debden,2219,2059
+20261128,Saturday,Denmark Hill,2815,2681
+20261128,Saturday,Deptford Bridge,3286,2868
+20261128,Saturday,Devons Road,2420,2141
+20261128,Saturday,Dollis Hill,4280,3767
+20261128,Saturday,Ealing Broadway,21104,21039
+20261128,Saturday,Ealing Common,2619,2509
+20261128,Saturday,Earls Court,23776,24548
+20261128,Saturday,East Acton,4203,3878
+20261128,Saturday,East Finchley,6829,6616
+20261128,Saturday,East Ham,15049,14170
+20261128,Saturday,East India,2761,2483
+20261128,Saturday,East Putney,6763,6556
+20261128,Saturday,Eastcote,2275,2217
+20261128,Saturday,Edgware,5543,5647
+20261128,Saturday,Edgware Road B,8810,8672
+20261128,Saturday,Edgware Road C&H,1,0
+20261128,Saturday,Edmonton Green,4156,3864
+20261128,Saturday,Elephant & Castle,19621,19331
+20261128,Saturday,Elm Park,4552,4585
+20261128,Saturday,Elverson Road,977,697
+20261128,Saturday,Embankment,37310,29632
+20261128,Saturday,Enfield Town,3752,3294
+20261128,Saturday,Epping,5429,4865
+20261128,Saturday,Euston,64831,64213
+20261128,Saturday,Euston NR,11622,12729
+20261128,Saturday,Euston Square,1,5
+20261128,Saturday,Fairlop,1705,1566
+20261128,Saturday,Farringdon,11962,9716
+20261128,Saturday,Finchley Central,6163,6075
+20261128,Saturday,Finchley Road,9700,8767
+20261128,Saturday,Finchley Road & Frognal,2962,2988
+20261128,Saturday,Finsbury Park,32137,32768
+20261128,Saturday,Forest Gate,1,0
+20261128,Saturday,Forest Hill,3779,3064
+20261128,Saturday,Fulham Broadway,8074,7537
+20261128,Saturday,Gallions Reach,1666,1451
+20261128,Saturday,Gants Hill,9786,9241
+20261128,Saturday,Gloucester Road,15423,13755
+20261128,Saturday,Golders Green,7523,7419
+20261128,Saturday,Goldhawk Road,2,2
+20261128,Saturday,Goodge Street,12344,5625
+20261128,Saturday,Gospel Oak,3096,2882
+20261128,Saturday,Grange Hill,353,306
+20261128,Saturday,Great Portland Street,1,7
+20261128,Saturday,Green Park,67902,57120
+20261128,Saturday,Greenford,4199,4185
+20261128,Saturday,Greenwich,5111,4711
+20261128,Saturday,Gunnersbury,4323,4052
+20261128,Saturday,Hackney Central,9866,10837
+20261128,Saturday,Hackney Downs,3597,3524
+20261128,Saturday,Hackney Wick,8465,9559
+20261128,Saturday,Haggerston,3,3
+20261128,Saturday,Hainault,3781,3814
+20261128,Saturday,Hammersmith C&H,3,2
+20261128,Saturday,Hammersmith D&P,30407,29597
+20261128,Saturday,Hampstead,5682,6003
+20261128,Saturday,Hampstead Heath,3862,3581
+20261128,Saturday,Hanger Lane,2917,3185
+20261128,Saturday,Harlesden,2421,2491
+20261128,Saturday,Harold Wood,1,7
+20261128,Saturday,Harringay Green Lanes,1828,1895
+20261128,Saturday,Harrow & Wealdstone,6030,5263
+20261128,Saturday,Harrow-on-the-Hill,9250,9355
+20261128,Saturday,Hatch End,750,810
+20261128,Saturday,Hatton Cross,5101,5190
+20261128,Saturday,Hayes & Harlington,0,11
+20261128,Saturday,Headstone Lane,494,462
+20261128,Saturday,Heathrow Terminal 4,6218,5599
+20261128,Saturday,Heathrow Terminal 5,13478,10233
+20261128,Saturday,Heathrow Terminals 2&3,20140,15767
+20261128,Saturday,Hendon Central,6326,5754
+20261128,Saturday,Heron Quays,5039,4725
+20261128,Saturday,High Barnet,5385,5339
+20261128,Saturday,High Street Kensington,15136,17920
+20261128,Saturday,Highams Park,3345,3125
+20261128,Saturday,Highbury & Islington,22615,23951
+20261128,Saturday,Highgate,6336,6438
+20261128,Saturday,Hillingdon,2074,1644
+20261128,Saturday,Holborn,37777,30139
+20261128,Saturday,Holland Park,6354,5169
+20261128,Saturday,Holloway Road,6321,5745
+20261128,Saturday,Homerton,5919,5372
+20261128,Saturday,Honor Oak Park,2118,1847
+20261128,Saturday,Hornchurch,4109,4110
+20261128,Saturday,Hounslow Central,4098,3903
+20261128,Saturday,Hounslow East,4324,4322
+20261128,Saturday,Hounslow West,5378,5223
+20261128,Saturday,Hyde Park Corner,11752,12837
+20261128,Saturday,Ickenham,888,848
+20261128,Saturday,Imperial Wharf,2890,2622
+20261128,Saturday,Island Gardens,2359,2018
+20261128,Saturday,Iver,1,1
+20261128,Saturday,Kennington,7676,8932
+20261128,Saturday,Kensal Green,2316,2276
+20261128,Saturday,Kensal Rise,3924,3600
+20261128,Saturday,Kensington Olympia,6890,6758
+20261128,Saturday,Kentish Town,10303,9852
+20261128,Saturday,Kentish Town West,2800,2566
+20261128,Saturday,Kenton,1721,1827
+20261128,Saturday,Kew Gardens,6359,6225
+20261128,Saturday,Kilburn,7364,7252
+20261128,Saturday,Kilburn High Road,893,1058
+20261128,Saturday,Kilburn Park,3634,3125
+20261128,Saturday,King George V,1527,1353
+20261128,Saturday,Kings Cross St Pancras,74967,69496
+20261128,Saturday,Kingsbury,3597,3610
+20261128,Saturday,Knightsbridge,32593,30193
+20261128,Saturday,Lambeth North,4197,3664
+20261128,Saturday,Lancaster Gate,10204,9285
+20261128,Saturday,Langdon Park,2678,2208
+20261128,Saturday,Langley Berks,1,1
+20261128,Saturday,Leicester Square,44803,61022
+20261128,Saturday,Lewisham DLR,5444,4817
+20261128,Saturday,Leyton,11659,11249
+20261128,Saturday,Leyton Midland Road,1761,1603
+20261128,Saturday,Leytonstone,9931,9997
+20261128,Saturday,Leytonstone High Road,1605,1532
+20261128,Saturday,Limehouse DLR,7090,6511
+20261128,Saturday,Liverpool St NR,24016,24363
+20261128,Saturday,Liverpool Street,65464,63375
+20261128,Saturday,London Bridge,112284,101031
+20261128,Saturday,London City Airport,1630,1365
+20261128,Saturday,London Fields,2542,2621
+20261128,Saturday,Loughton,3769,3991
+20261128,Saturday,Maida Vale,3642,3305
+20261128,Saturday,Maidenhead,455,435
+20261128,Saturday,Manor House,7417,6821
+20261128,Saturday,Manor Park,1,4
+20261128,Saturday,Mansion House,3760,4338
+20261128,Saturday,Marble Arch,32370,23303
+20261128,Saturday,Marylebone,17338,17511
+20261128,Saturday,Mile End,14393,14492
+20261128,Saturday,Mill Hill East,2088,2158
+20261128,Saturday,Monument,18631,12167
+20261128,Saturday,Moor Park,670,958
+20261128,Saturday,Moorgate,13636,17054
+20261128,Saturday,Morden,11486,11371
+20261128,Saturday,Mornington Crescent,6375,4400
+20261128,Saturday,Mudchute,1893,1716
+20261128,Saturday,Neasden,2882,2617
+20261128,Saturday,New Cross,3302,3192
+20261128,Saturday,New Cross Gate,2878,2994
+20261128,Saturday,Newbury Park,13309,13375
+20261128,Saturday,Nine Elms,5558,5161
+20261128,Saturday,North Acton,7988,7924
+20261128,Saturday,North Ealing,690,607
+20261128,Saturday,North Greenwich,36433,39520
+20261128,Saturday,North Harrow,1449,1219
+20261128,Saturday,North Wembley,1508,1405
+20261128,Saturday,Northfields,3893,3598
+20261128,Saturday,Northolt,7701,6891
+20261128,Saturday,Northwick Park,2515,2348
+20261128,Saturday,Northwood,2241,2019
+20261128,Saturday,Northwood Hills,1463,1229
+20261128,Saturday,Norwood Junction,5248,4377
+20261128,Saturday,Notting Hill Gate,26240,28246
+20261128,Saturday,Oakwood,3890,3647
+20261128,Saturday,Old Street,23518,24721
+20261128,Saturday,Osterley,2271,2011
+20261128,Saturday,Oval,7120,7006
+20261128,Saturday,Oxford Circus,49045,111688
+20261128,Saturday,Paddington,11153,11296
+20261128,Saturday,Park Royal,1541,1586
+20261128,Saturday,Parsons Green,6747,6569
+20261128,Saturday,Peckham Rye,6143,6201
+20261128,Saturday,Penge West,219,197
+20261128,Saturday,Perivale,2177,2127
+20261128,Saturday,Piccadilly Circus,48863,54804
+20261128,Saturday,Pimlico,9943,9719
+20261128,Saturday,Pinner,2383,2094
+20261128,Saturday,Plaistow,5958,5524
+20261128,Saturday,Pontoon Dock DLR,3175,3118
+20261128,Saturday,Poplar,1180,1110
+20261128,Saturday,Preston Road,2489,2457
+20261128,Saturday,Prince Regent,1451,1343
+20261128,Saturday,Pudding Mill Lane,5034,5298
+20261128,Saturday,Putney Bridge,4611,4911
+20261128,Saturday,Queens Park,6207,5810
+20261128,Saturday,Queens Rd Peckham,2631,2155
+20261128,Saturday,Queensbury,3227,3142
+20261128,Saturday,Queensway,15140,14229
+20261128,Saturday,Ravenscourt Park,3366,3143
+20261128,Saturday,Rayners Lane,3449,3477
+20261128,Saturday,Reading,935,913
+20261128,Saturday,Rectory Road,1832,1646
+20261128,Saturday,Redbridge,3563,3196
+20261128,Saturday,Regents Park,5195,3416
+20261128,Saturday,Richmond,21894,19230
+20261128,Saturday,Rickmansworth,1912,1817
+20261128,Saturday,Roding Valley,163,162
+20261128,Saturday,Romford,0,10
+20261128,Saturday,Rotherhithe,0,1
+20261128,Saturday,Royal Albert,1514,1418
+20261128,Saturday,Royal Victoria,3218,2796
+20261128,Saturday,Ruislip,1615,1532
+20261128,Saturday,Ruislip Gardens,1204,1038
+20261128,Saturday,Ruislip Manor,1583,1474
+20261128,Saturday,Russell Square,13656,11669
+20261128,Saturday,Seven Sisters,16810,16830
+20261128,Saturday,Shadwell DLR,6879,6396
+20261128,Saturday,Shadwell LO,1,1
+20261128,Saturday,Shenfield,249,209
+20261128,Saturday,Shepherds Bush,34577,32254
+20261128,Saturday,Shepherds Bush LO,16177,16599
+20261128,Saturday,Shepherds Bush Market,21,19
+20261128,Saturday,Shoreditch High Street,0,6
+20261128,Saturday,Silver Street,2592,2303
+20261128,Saturday,Sloane Square,24311,24479
+20261128,Saturday,Slough,400,265
+20261128,Saturday,Snaresbrook,2462,2490
+20261128,Saturday,South Acton,874,760
+20261128,Saturday,South Ealing,2941,2894
+20261128,Saturday,South Hampstead,487,533
+20261128,Saturday,South Harrow,1956,2058
+20261128,Saturday,South Kensington,39667,40742
+20261128,Saturday,South Kenton,738,670
+20261128,Saturday,South Quay,3547,3223
+20261128,Saturday,South Ruislip,2447,2405
+20261128,Saturday,South Tottenham,1637,1666
+20261128,Saturday,South Wimbledon,5016,5096
+20261128,Saturday,South Woodford,5537,5738
+20261128,Saturday,Southall,1,102
+20261128,Saturday,Southbury,1145,1398
+20261128,Saturday,Southfields,6014,5499
+20261128,Saturday,Southgate,5716,5291
+20261128,Saturday,Southwark,10107,10301
+20261128,Saturday,St James Street,2158,1973
+20261128,Saturday,St James's Park,8811,8547
+20261128,Saturday,St Johns Wood,7403,7292
+20261128,Saturday,St Pauls,14959,14494
+20261128,Saturday,Stamford Brook,2972,2956
+20261128,Saturday,Stamford Hill,755,663
+20261128,Saturday,Stanmore,4742,4755
+20261128,Saturday,Star Lane DLR,1491,1273
+20261128,Saturday,Stepney Green,4919,4771
+20261128,Saturday,Stockwell,11716,10765
+20261128,Saturday,Stoke Newington,2064,1969
+20261128,Saturday,Stonebridge Park,2797,2538
+20261128,Saturday,Stratford,103939,105473
+20261128,Saturday,Stratford High Street,1016,1256
+20261128,Saturday,Stratford International,4020,3484
+20261128,Saturday,Sudbury Hill,1501,1371
+20261128,Saturday,Sudbury Town,1446,1190
+20261128,Saturday,Surrey Quays,0,6
+20261128,Saturday,Swiss Cottage,6778,6696
+20261128,Saturday,Sydenham SR,2567,2610
+20261128,Saturday,Temple,7394,6389
+20261128,Saturday,Theobalds Grove,855,768
+20261128,Saturday,Theydon Bois,1365,1243
+20261128,Saturday,Tooting Bec,9184,8603
+20261128,Saturday,Tooting Broadway,17334,16585
+20261128,Saturday,Tottenham Court Road,75376,84997
+20261128,Saturday,Tottenham Hale,27551,24939
+20261128,Saturday,Totteridge & Whetstone,3210,3144
+20261128,Saturday,Tower Gateway,3658,3567
+20261128,Saturday,Tower Hill,25910,26642
+20261128,Saturday,Tufnell Park,5162,4609
+20261128,Saturday,Turkey Street,1154,1064
+20261128,Saturday,Turnham Green,6886,6818
+20261128,Saturday,Turnpike Lane,9455,8943
+20261128,Saturday,Twyford,144,99
+20261128,Saturday,Upminster,9477,8864
+20261128,Saturday,Upminster Bridge,1304,1142
+20261128,Saturday,Upney,2517,2205
+20261128,Saturday,Upper Holloway,1554,1634
+20261128,Saturday,Upton Park,11603,11101
+20261128,Saturday,Uxbridge,7495,6640
+20261128,Saturday,Vauxhall,39180,34781
+20261128,Saturday,Victoria,88586,85006
+20261128,Saturday,W Silvertown,3273,3367
+20261128,Saturday,Walthamstow Central,19389,19059
+20261128,Saturday,Walthamstow Queens Road,1106,1173
+20261128,Saturday,Wanstead,3263,3062
+20261128,Saturday,Wanstead Park,2316,1905
+20261128,Saturday,Wapping,0,8
+20261128,Saturday,Warren Street,20708,14388
+20261128,Saturday,Warwick Avenue,4876,4665
+20261128,Saturday,Waterloo,104475,99212
+20261128,Saturday,Watford High Street,1903,1682
+20261128,Saturday,Watford Junction,6159,5507
+20261128,Saturday,Watford Met,1207,1119
+20261128,Saturday,Wembley Central,5446,5828
+20261128,Saturday,Wembley Park,25446,25009
+20261128,Saturday,West Acton,1554,1562
+20261128,Saturday,West Brompton,6370,5822
+20261128,Saturday,West Croydon,3379,2636
+20261128,Saturday,West Drayton,1,5
+20261128,Saturday,West Finchley,1614,1488
+20261128,Saturday,West Ham,7768,7655
+20261128,Saturday,West Hampstead,12412,11103
+20261128,Saturday,West Hampstead LO,8582,7661
+20261128,Saturday,West Harrow,1049,1104
+20261128,Saturday,West India Quay,1255,972
+20261128,Saturday,West Kensington,6189,5831
+20261128,Saturday,West Ruislip,2770,2833
+20261128,Saturday,Westbourne Park,4,2
+20261128,Saturday,Westferry,4480,3770
+20261128,Saturday,Westminster,26539,27639
+20261128,Saturday,White City,14324,13634
+20261128,Saturday,White Hart Lane,2227,1920
+20261128,Saturday,Whitechapel,12236,11609
+20261128,Saturday,Willesden Green,6885,6734
+20261128,Saturday,Willesden Junction,5222,4987
+20261128,Saturday,Wimbledon,21770,21037
+20261128,Saturday,Wimbledon Park,2272,2286
+20261128,Saturday,Wood Green,14116,12854
+20261128,Saturday,Wood Lane,6,8
+20261128,Saturday,Wood Street,2720,2461
+20261128,Saturday,Woodford,6322,6083
+20261128,Saturday,Woodgrange Park,1888,1516
+20261128,Saturday,Woodside Park,3291,2629
+20261128,Saturday,Woolwich Arsenal DLR,16709,15327
+20261128,Saturday,Woolwich Arsenal NR,3099,2448
